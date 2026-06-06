@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGAP - LKjIP</title>
+    <!-- Loading Tailwind CSS for high fidelity design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 6px;
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+<div class="container mx-auto px-4 py-6 max-w-7xl flex-grow">
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r from-blue-900 to-indigo-800 text-white rounded-2xl p-6 md:p-8 shadow-lg mb-8 relative overflow-hidden">
+        <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/5 rounded-full blur-2xl"></div>
+        <div class="absolute -left-10 -top-10 w-40 h-40 bg-white/5 rounded-full blur-2xl"></div>
+        <div class="relative z-10">
+            <span class="inline-block bg-amber-500/90 text-slate-900 text-xs font-extrabold uppercase px-3 py-1 rounded-full mb-3 tracking-wider shadow-sm">
+                Model Inovasi Evaluasi Mandiri - by Maganghub Batch III
+            </span>
+            <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight">SIGAP - LKjIP</h1>
+            <p class="text-blue-100 mt-2 text-sm md:text-base max-w-3xl font-normal leading-relaxed">
+                SISTEM INTEGRASI GENERATOR ANALISIS DAN PRESISI PELAPORAN KINERJA
+            </p>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs Menu (Re-ordered according to request) -->
+    <div class="border-b border-slate-200 mb-6 overflow-x-auto scrollbar-none custom-scrollbar">
+        <nav class="flex space-x-1 min-w-max pb-2" aria-label="Tabs">
+            <button onclick="openTab('pedomanguide')" class="tab-btn px-4 py-3 rounded-t-lg font-bold text-sm transition-all duration-200 border-b-2 bg-blue-950 text-white border-blue-950 active-tab-style" id="tab-pedomanguide">
+                 I. Guideline Acuan
+            </button>
+            <button onclick="openTab('kerangkapikir')" class="tab-btn px-4 py-3 rounded-t-lg font-bold text-sm transition-all duration-200 border-b-2 border-transparent text-slate-600 hover:text-blue-900 hover:bg-slate-100" id="tab-kerangkapikir">
+                 II. Anatomi SAKIP
+            </button>
+            <button onclick="openTab('kalkulator')" class="tab-btn px-4 py-3 rounded-t-lg font-bold text-sm transition-all duration-200 border-b-2 border-transparent text-slate-600 hover:text-blue-900 hover:bg-slate-100" id="tab-kalkulator">
+                 III. Kalkulator Capaian
+            </button>
+            <button onclick="openTab('formulakit')" class="tab-btn px-4 py-3 rounded-t-lg font-bold text-sm transition-all duration-200 border-b-2 border-transparent text-slate-600 hover:text-blue-900 hover:bg-slate-100" id="tab-formulakit">
+                 IV. Generator Narasi IKK
+            </button>
+            <button onclick="openTab('studikasus')" class="tab-btn px-4 py-3 rounded-t-lg font-bold text-sm transition-all duration-200 border-b-2 border-transparent text-slate-600 hover:text-blue-900 hover:bg-slate-100" id="tab-studikasus">
+                 V. Lab Informasi
+            </button>
+            <button onclick="openTab('kamusdiksi')" class="tab-btn px-4 py-3 rounded-t-lg font-bold text-sm transition-all duration-200 border-b-2 border-transparent text-slate-600 hover:text-blue-900 hover:bg-slate-100" id="tab-kamusdiksi">
+                 VI. Kamus Diksi
+            </button>
+            <button onclick="openTab('qualitycontrol')" class="tab-btn px-4 py-3 rounded-t-lg font-bold text-sm transition-all duration-200 border-b-2 border-transparent text-slate-600 hover:text-blue-900 hover:bg-slate-100" id="tab-qualitycontrol">
+                 VII. Quality Control
+            </button>
+        </nav>
+    </div>
+
+    <!-- TAB CONTENT SECTIONS -->
+    <main>
+
+        <!-- TAB 1: GUIDELINE ACUAN (NOW ACTIVE FIRST) -->
+        <section id="content-pedomanguide" class="tab-pane block">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-2xl font-bold text-slate-900 border-l-4 border-amber-500 pl-4 mb-4">
+                    Evaluasi Bab III Akuntabilitas Kinerja: Dokumen Pedoman Utama
+                </h2>
+                <div class="bg-blue-50 border border-blue-200 text-blue-900 rounded-xl p-4 mb-6">
+                    <strong>Pilar Akuntabilitas SAKIP:</strong> Memberikan kejelasan kepada Evaluator Nasional (KemenPAN-RB) mengenai pemanfaatan anggaran publik (DIPA) secara seefektif mungkin dalam mencapai target strategis instansi, yang disajikan melalui pelaporan yang objektif, akurat, dan komprehensif.
+                </div>
+
+                <h3 class="text-lg font-bold text-slate-800 border-b border-slate-200 pb-2 mb-3 mt-6">
+                    Analisis Wajib Indikator Kinerja Kegiatan (IKK)
+                </h3>
+                <p class="text-slate-600 mb-4">
+                    Nilai optimal pada evaluasi SAKIP diberikan kepada laporan yang menyajikan analisis kinerja mendalam. Guna memenuhi standar penilaian tersebut, Anda diinformasikan untuk menguraikan 8 komponen analisis berikut:
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                        <span class="font-extrabold text-blue-900 text-sm block mb-1">1. Hubungan Target & Realisasi</span>
+                        <p class="text-xs text-slate-500">Perbandingan data kuantitatif tahun berjalan beserta persentase formula capaian akuntabilitas.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                        <span class="font-extrabold text-blue-900 text-sm block mb-1">5. Analisis Kausalitas (Root Cause)</span>
+                        <p class="text-xs text-slate-500">Pembandingan performa tahun ini dengan capaian 2-3 tahun sebelumnya (Year-on-Year).</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                        <span class="font-extrabold text-blue-900 text-sm block mb-1">2. Perbandingan Tren Historis</span>
+                        <p class="text-xs text-slate-500">Analisis kontribusi capaian tahun ini terhadap pemenuhan target akhir dokumen Renstra Kantor Wilayah.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                        <span class="font-extrabold text-blue-900 text-sm block mb-1">6. Keterkaitan Anggaran (Linkage Finansial)</span>
+                        <p class="text-xs text-slate-500">Menganalisis kedudukan capaian satker di atas atau di bawah standar nasional/regional.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                        <span class="font-extrabold text-blue-900 text-sm block mb-1">3. Keterkaitan Target Jangka Menengah</span>
+                        <p class="text-xs text-slate-500">Uraian faktor pendorong internal, eksternal, hambatan teknis, serta mitigasi penanggulangan masalah.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                        <span class="font-extrabold text-blue-900 text-sm block mb-1">7. Program Aksi Penunjang DIPA</span>
+                        <p class="text-xs text-slate-500">Menghubungkan persentase daya serap keuangan dengan tingkat keberhasilan output fisik program.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                        <span class="font-extrabold text-blue-900 text-sm block mb-1">4. Perbandingan Standar Nasional</span>
+                        <p class="text-xs text-slate-500">Rincian konkret sosialisasi, operasi pasar, fasilitasi, atau intervensi kegiatan andalan satker.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                        <span class="font-extrabold text-blue-900 text-sm block mb-1">8. Manajemen Risiko Strategis</span>
+                        <p class="text-xs text-slate-500">Identifikasi kerawanan operasional di lapangan serta aksi nyata pengendalian waskat yang diterapkan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2: ANATOMI SAKIP -->
+        <section id="content-kerangkapikir" class="tab-pane hidden">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-2xl font-bold text-slate-900 border-l-4 border-amber-500 pl-4 mb-4">
+                    Kerangka Pikir SAKIP (Pillars of Performance Narrative)
+                </h2>
+                <p class="text-slate-600 mb-6">
+                    Kombinasi analisis deskriptif logis didasarkan pada empat pilar pokok narasi akuntabilitas kinerja:
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <div class="bg-emerald-50 border-t-4 border-emerald-500 rounded-xl p-5 shadow-sm">
+                        <div class="text-3xl mb-2">📊</div>
+                        <h4 class="font-extrabold text-emerald-950 text-sm mb-2">1. WHAT (Deskripsi Kinerja)</h4>
+                        <p class="text-xs text-emerald-900 leading-relaxed">
+                            Penyajian data objektif: target numerik, realisasi konkret, persentase hitungan, serta visualisasi garis tren histori multi-tahun.
+                        </p>
+                    </div>
+                    <div class="bg-blue-50 border-t-4 border-blue-500 rounded-xl p-5 shadow-sm">
+                        <div class="text-3xl mb-2">🧩</div>
+                        <h4 class="font-extrabold text-blue-950 text-sm mb-2">2. WHY (Akar Penyebab)</h4>
+                        <p class="text-xs text-blue-900 leading-relaxed">
+                            Identifikasi kausalitas: apa pemicu kesuksesan terobosan, apa rintangan sistemik, dan mengapa inovasi diperlukan.
+                        </p>
+                    </div>
+                    <div class="bg-amber-50 border-t-4 border-amber-500 rounded-xl p-5 shadow-sm">
+                        <div class="text-3xl mb-2">💰</div>
+                        <h4 class="font-extrabold text-amber-950 text-sm mb-2">3. EFFICIENCY (Linkage Finansial)</h4>
+                        <p class="text-xs text-amber-900 leading-relaxed">
+                            Value for money: analisis pengeluaran rupiah operasional draf DIPA terhadap besaran dampak/manfaat sosial di lapangan.
+                        </p>
+                    </div>
+                    <div class="bg-purple-50 border-t-4 border-purple-500 rounded-xl p-5 shadow-sm">
+                        <div class="text-3xl mb-2">🚀</div>
+                        <h4 class="font-extrabold text-purple-950 text-sm mb-2">4. NEXT STEP (Keberlanjutan)</h4>
+                        <p class="text-xs text-purple-900 leading-relaxed">
+                            Rencana aksi pemulihan: strategi mitigasi risiko di triwulan berikutnya serta standardisasi SOP bagi unit kerja.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: KALKULATOR CAPAIAN -->
+        <section id="content-kalkulator" class="tab-pane hidden">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 mb-6">
+                <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-slate-100 pb-4 mb-6 gap-4">
+                    <div>
+                        <h2 class="text-xl font-bold text-slate-950 flex items-center gap-2">
+                            <span class="p-2 bg-blue-100 text-blue-900 rounded-lg">📊</span>
+                            Capaian Kinerja Indikator Kegiatan
+                        </h2>
+                        <p class="text-xs text-slate-500 mt-1">Perhitungan otomatis persentase capaian kinerja berdasarkan polaritas indikator.</p>
+                    </div>
+                </div>
+
+                <div class="bg-amber-50/70 border border-amber-200/80 rounded-xl p-4 mb-6 text-sm text-amber-900">
+                    <h4 class="font-bold mb-1 flex items-center gap-1.5 text-amber-950">
+                        💡 Panduan Input & Integrasi:
+                    </h4>
+                    <ol class="list-decimal pl-5 space-y-1">
+                        <li>Gunakan tombol <strong class="text-emerald-700">+ Tambah Baris</strong> untuk menyusun seluruh indikator satker.</li>
+                        <li>Tentukan <strong>Polaritas</strong>: <span class="underline">Positif (+)</span> (makin besar realisasi makin bagus) atau <span class="underline">Negatif (-)</span> (makin kecil realisasi makin bagus).</li>
+                        <li>Gunakan tombol <strong class="text-blue-700">Hubungkan ke IKK 1-14</strong> pada baris tabel untuk mengirimkan kalkulasi langsung ke modul narasi di Tab IV!</li>
+                    </ol>
+                </div>
+
+                <!-- Responsive Table container -->
+                <div class="overflow-x-auto border border-slate-100 rounded-xl mb-6">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-50 text-slate-700 text-xs font-bold uppercase tracking-wider">
+                                <th class="p-4 border-b border-slate-200 text-center w-12">No</th>
+                                <th class="p-4 border-b border-slate-200 min-w-[220px]">Sasaran Strategis / Kegiatan</th>
+                                <th class="p-4 border-b border-slate-200 min-w-[240px]">Indikator Kinerja Kegiatan (IKK)</th>
+                                <th class="p-4 border-b border-slate-200 w-28 text-center">Polaritas</th>
+                                <th class="p-4 border-b border-slate-200 w-28 text-center">Target</th>
+                                <th class="p-4 border-b border-slate-200 w-28 text-center">Realisasi</th>
+                                <th class="p-4 border-b border-slate-200 w-28 text-center">Capaian</th>
+                                <th class="p-4 border-b border-slate-200 w-36 text-center">Kategori</th>
+                                <th class="p-4 border-b border-slate-200 w-44 text-center">Aksi / Integrasi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-capaian" class="divide-y divide-slate-100 text-sm">
+                            <!-- Row 1 -->
+                            <tr data-row-id="1">
+                                <td class="p-4 text-center font-bold text-slate-500 row-num">1</td>
+                                <td class="p-2">
+                                    <textarea class="w-full p-2 border border-slate-200 rounded-lg text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none" rows="2" placeholder="Tulis sasaran...">Meningkatnya Kualitas Pelayanan Hukum dan Pembinaan Kesadaran Hukum Masyarakat</textarea>
+                                </td>
+                                <td class="p-2">
+                                    <textarea class="w-full p-2 border border-slate-200 rounded-lg text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none" rows="2" placeholder="Tulis indikator...">Persentase kasus bantuan hukum litigasi yang diselesaikan bagi kelompok masyarakat miskin</textarea>
+                                </td>
+                                <td class="p-2 text-center">
+                                    <select class="p-2 border border-slate-200 rounded-lg text-xs bg-white w-full focus:ring-2 focus:ring-blue-500 focus:outline-none select-polarity" onchange="calculateRow(this)">
+                                        <option value="positif" selected>Positif (+)</option>
+                                        <option value="negatif">Negatif (-)</option>
+                                    </select>
+                                </td>
+                                <td class="p-2">
+                                    <input type="number" class="w-full p-2 border border-slate-200 rounded-lg text-xs text-right focus:ring-2 focus:ring-blue-500 focus:outline-none val-target" value="100" step="any" oninput="calculateRow(this)">
+                                </td>
+                                <td class="p-2">
+                                    <input type="number" class="w-full p-2 border border-slate-200 rounded-lg text-xs text-right focus:ring-2 focus:ring-blue-500 focus:outline-none val-realisasi" value="96.35" step="any" oninput="calculateRow(this)">
+                                </td>
+                                <td class="p-4 text-right font-bold text-slate-900 cell-capaian">96.35%</td>
+                                <td class="p-4 text-center">
+                                    <span class="badge badge-berhasil bg-blue-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold cell-kategori shadow-sm">Berhasil</span>
+                                </td>
+                                <td class="p-2 text-center">
+                                    <div class="flex flex-col gap-1">
+                                        <select class="p-1 border border-slate-200 rounded bg-white text-[11px] select-ikk-map" onchange="mapToIKK(this, 1)">
+                                            <option value="">-- Hubungkan ke IKK --</option>
+                                            <option value="1">IKK 1 (TL BPK)</option>
+                                            <option value="2">IKK 2 (Dukman)</option>
+                                            <option value="3">IKK 3 (AHU Pemahaman)</option>
+                                            <option value="4">IKK 4 (AHU Pengaduan)</option>
+                                            <option value="5">IKK 5 (KI Kepatuhan)</option>
+                                            <option value="6">IKK 6 (KI Pelanggaran)</option>
+                                            <option value="7">IKK 7 (KI Maturitas)</option>
+                                            <option value="8">IKK 8 (BPHN Anev Perda)</option>
+                                            <option value="9">IKK 9 (BPHN Bankum)</option>
+                                            <option value="10">IKK 10 (BPHN JDIH)</option>
+                                            <option value="11">IKK 11 (BPHN Posbankum)</option>
+                                            <option value="12">IKK 12 (PP Rencana)</option>
+                                            <option value="13">IKK 13 (PP Rancang)</option>
+                                            <option value="14">IKK 14 (BSK Kebijakan)</option>
+                                        </select>
+                                        <button class="text-rose-600 hover:text-rose-800 text-xs font-bold py-1 px-2 hover:bg-rose-50 rounded" onclick="deleteRow(this)">Hapus Baris</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <!-- Row 2 -->
+                            <tr data-row-id="2">
+                                <td class="p-4 text-center font-bold text-slate-500 row-num">2</td>
+                                <td class="p-2">
+                                    <textarea class="w-full p-2 border border-slate-200 rounded-lg text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none" rows="2">Meningkatnya Kualitas Pelayanan Hukum dan Pembinaan Kesadaran Hukum Masyarakat</textarea>
+                                </td>
+                                <td class="p-2">
+                                    <textarea class="w-full p-2 border border-slate-200 rounded-lg text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none" rows="2">Jumlah Desa/Kelurahan Sadar Hukum yang Dibina</textarea>
+                                </td>
+                                <td class="p-2 text-center">
+                                    <select class="p-2 border border-slate-200 rounded-lg text-xs bg-white w-full focus:ring-2 focus:ring-blue-500 focus:outline-none select-polarity" onchange="calculateRow(this)">
+                                        <option value="positif" selected>Positif (+)</option>
+                                        <option value="negatif">Negatif (-)</option>
+                                    </select>
+                                </td>
+                                <td class="p-2">
+                                    <input type="number" class="w-full p-2 border border-slate-200 rounded-lg text-xs text-right focus:ring-2 focus:ring-blue-500 focus:outline-none val-target" value="7" step="any" oninput="calculateRow(this)">
+                                </td>
+                                <td class="p-2">
+                                    <input type="number" class="w-full p-2 border border-slate-200 rounded-lg text-xs text-right focus:ring-2 focus:ring-blue-500 focus:outline-none val-realisasi" value="10" step="any" oninput="calculateRow(this)">
+                                </td>
+                                <td class="p-4 text-right font-bold text-slate-900 cell-capaian">142.86%</td>
+                                <td class="p-4 text-center">
+                                    <span class="badge badge-sangat-berhasil bg-emerald-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold cell-kategori shadow-sm">Sangat Berhasil</span>
+                                </td>
+                                <td class="p-2 text-center">
+                                    <div class="flex flex-col gap-1">
+                                        <select class="p-1 border border-slate-200 rounded bg-white text-[11px] select-ikk-map" onchange="mapToIKK(this, 2)">
+                                            <option value="">-- Hubungkan ke IKK --</option>
+                                            <option value="1">IKK 1 (TL BPK)</option>
+                                            <option value="2">IKK 2 (Dukman)</option>
+                                            <option value="3">IKK 3 (AHU Pemahaman)</option>
+                                            <option value="4">IKK 4 (AHU Pengaduan)</option>
+                                            <option value="5">IKK 5 (KI Kepatuhan)</option>
+                                            <option value="6">IKK 6 (KI Pelanggaran)</option>
+                                            <option value="7">IKK 7 (KI Maturitas)</option>
+                                            <option value="8">IKK 8 (BPHN Anev Perda)</option>
+                                            <option value="9">IKK 9 (BPHN Bankum)</option>
+                                            <option value="10">IKK 10 (BPHN JDIH)</option>
+                                            <option value="11">IKK 11 (BPHN Posbankum)</option>
+                                            <option value="12">IKK 12 (PP Rencana)</option>
+                                            <option value="13">IKK 13 (PP Rancang)</option>
+                                            <option value="14">IKK 14 (BSK Kebijakan)</option>
+                                        </select>
+                                        <button class="text-rose-600 hover:text-rose-800 text-xs font-bold py-1 px-2 hover:bg-rose-50 rounded" onclick="deleteRow(this)">Hapus Baris</button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="flex flex-wrap gap-3">
+                    <button onclick="addRow()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold px-4 py-2 rounded-lg transition shadow-sm flex items-center gap-1.5">
+                        ➕ Tambah Baris Indikator
+                    </button>
+                    <button onclick="calculateAll()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-bold px-4 py-2 rounded-lg transition border border-slate-200 flex items-center gap-1.5">
+                        🔄 Hitung Ulang Semua
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Stat Card -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+                    <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3 mb-4">
+                        📊 Statistik Kumulatif Satker
+                    </h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center text-sm py-1">
+                            <span class="text-slate-500">Total Indikator Diukur:</span>
+                            <span id="stat-total" class="font-extrabold text-slate-900 bg-slate-100 px-3 py-1 rounded-md">2</span>
+                        </div>
+                        <div class="flex justify-between items-center border-t border-slate-100 text-sm py-2">
+                            <span class="text-slate-500">Rata-rata Capaian (Capped 120%):</span>
+                            <span id="stat-avg" class="font-black text-blue-900 text-lg">119.61%</span>
+                        </div>
+                        <div class="flex justify-between items-center border-t border-slate-100 text-sm py-2">
+                            <span class="text-slate-500">Predikat Kinerja Organisasi:</span>
+                            <span id="stat-predikat" class="badge bg-emerald-500 text-white text-xs px-3 py-1 rounded-full font-bold shadow-sm">Sangat Berhasil</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Regulation Card -->
+                <div class="bg-amber-50 rounded-2xl border border-amber-200 p-6 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-amber-950 font-extrabold text-lg flex items-center gap-2 mb-2">
+                            ⚠️ Regulasi Batas Kinerja (Cap 120%)
+                        </h3>
+                        <p class="text-amber-900 text-sm leading-relaxed">
+                            Berdasarkan dokumen petunjuk penyusunan LKjIP (KemenPAN-RB No. 53 Tahun 2014), nilai capaian individu yang melebihi batas target yang ekstrem dibatasi maksimal <strong>120%</strong> untuk perhitungan rata-rata agregat/kumulatif organisasi. Hal ini bertujuan untuk menghindari bias performansi di mana pencapaian ekstrem satu indikator menyamarkan kegagalan indikator vital lainnya.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 4: GENERATOR NARASI IKK -->
+        <section id="content-formulakit" class="tab-pane hidden">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 mb-6">
+                <h2 class="text-2xl font-bold text-slate-900 border-l-4 border-amber-500 pl-4 mb-3">
+                    Toolkit Formula Narasi Kontekstual & Skenario Capaian (IKK 1 s.d IKK 14)
+                </h2>
+                <p class="text-slate-600 mb-6">
+                    Pilih salah satu Indikator Kinerja Kegiatan (IKK) di bawah ini. Anda dapat menyalin draf template komprehensif 8 sub-bab evaluasi yang telah disinkronisasikan dengan data isian dari modul Kalkulator.
+                </p>
+
+                <!-- IKK Selector Dropdown -->
+                <div class="mb-6">
+                    <label for="ikkSelector" class="block font-bold text-slate-800 text-sm mb-2">
+                        Pilih Indikator Kinerja Kegiatan (IKK) untuk Ditinjau/Diedit:
+                    </label>
+                    <select id="ikkSelector" onchange="generateTemplate()" class="w-full p-3 border border-slate-300 rounded-xl bg-white text-slate-900 font-semibold focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                        <option value="1" selected>IKK 1: Persentase tindak lanjut rekomendasi hasil pemeriksaan BPK (Sekretariat Jenderal)</option>
+                        <option value="2">IKK 2: Indeks kepuasan terhadap layanan dukungan manajemen (Sekretariat Jenderal)</option>
+                        <option value="3">IKK 3: Tingkat Pemahaman Masyarakat terhadap Layanan AHU di Wilayah (Administrasi Hukum Umum)</option>
+                        <option value="4">IKK 4: Persentase Penyelesaian Laporan Pengaduan Masyarakat terkait Notaris (Administrasi Hukum Umum)</option>
+                        <option value="5">IKK 5: Tingkat kepatuhan layanan pelindungan Kekayaan Intelektual (Kekayaan Intelektual)</option>
+                        <option value="6">IKK 6: Persentase Pelanggaran Kekayaan Intelektual yang Selesai Ditangani (Kekayaan Intelektual)</option>
+                        <option value="7">IKK 7: Tingkat Maturitas Pengelolaan Pemanfaatan Kekayaan Intelektual (Kekayaan Intelektual)</option>
+                        <option value="8">IKK 8: Persentase Hasil Anev Pelaksanaan Perda yang Ditindaklanjuti Pemda (BPHN)</option>
+                        <option value="9">IKK 9: Persentase Pemberian Bantuan Hukum secara Litigasi dan Non Litigasi (BPHN)</option>
+                        <option value="10">IKK 10: Tingkat Penyelesaian Layanan Pengelolaan Dokumen dan Informasi Hukum Nasional di Wilayah (BPHN)</option>
+                        <option value="11">IKK 11: Persentase Pos Bantuan Hukum di Wilayah yang Terbentuk Terhadap Total Desa/Kelurahan (BPHN)</option>
+                        <option value="12">IKK 12: Persentase Perencanaan Peraturan Perundang-Undangan di Daerah yang Difasilitasi (Ditjen PP)</option>
+                        <option value="13">IKK 13: Persentase Perancangan Peraturan Perundang-Undangan di Daerah yang Difasilitasi (Ditjen PP)</option>
+                        <option value="14">IKK 14: Persentase Tindak Lanjut Rekomendasi Strategi Kebijakan Hukum di Wilayah (BSK Hukum)</option>
+                    </select>
+                </div>
+
+                <div id="dynamicTemplateBox" class="mt-6">
+                    <!-- Dynamic template output will be injected here by Javascript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: LAB INFORMASI -->
+        <section id="content-studikasus" class="tab-pane hidden">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-2xl font-bold text-slate-900 border-l-4 border-amber-500 pl-4 mb-4">
+                    Lab Studi Kasus: Transformasi Komparatif Gaya Narasi (Lab Informasi)
+                </h2>
+                <p class="text-slate-600 mb-6">
+                    Bandingkan kegagalan perumusan draf deskriptif konvensional dengan draf analitis 8 sub-bab yang disarankan guna menembus standardisasi penilaian nilai evaluasi SAKIP "A":
+                </p>
+
+                <div class="space-y-6">
+                    <div class="p-5 bg-rose-50 border-l-4 border-rose-500 rounded-r-xl">
+                        <span class="font-extrabold text-rose-950 text-sm block mb-2">❌ MODEL DESKRIPTIF MONOTON (Kategori Nilai CC - B)</span>
+                        <p class="text-xs text-rose-900 leading-relaxed italic">
+                            "Target Indikator Persentase Pegawai yang Mengikuti Diklat tahun 2026 adalah 85%, realisasi 90%. Capaiannya sebesar 105.8% dan melampaui target. Anggaran yang dihabiskan Rp45.000.000. Kegiatan yang dilakukan adalah diklat kepemimpinan. Semua lancar tanpa kendala."
+                        </p>
+                    </div>
+
+                    <div class="p-5 bg-emerald-50 border-l-4 border-emerald-500 rounded-r-xl">
+                        <span class="font-extrabold text-emerald-950 text-sm block mb-2">✅ MODEL ANALITIS TEKSTUAL MATUR (Kategori Nilai BB - A)</span>
+                        <p class="text-xs text-emerald-900 leading-relaxed">
+                            "Pada tahun anggaran 2026, target performa ditetapkan sebesar 85% dan terealisasi optimal sebesar 90% (capaian akuntabilitas 105.88%). Akselerasi pemenuhan target ini dipicu faktor internal berupa pemanfaatan E-Learning Community. <strong>Keberhasilan ini ditunjang secara konkret melalui program penunjang berupa Pelaksanaan Workshop Kompetensi Mandiri Terpadu dan Kegiatan Sosialisasi Akselerasi Jabatan Fungsional yang memfasilitasi kebutuhan pegawai secara masif.</strong> Dukungan finansial terserap 100% (Rp45.000.000) yang mencerminkan asas Value for Money. Sebagai langkah keberlanjutan (Next Step), instansi menginisiasi penyusunan analisis risiko operasional berkala."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 6: KAMUS DIKSI -->
+        <section id="content-kamusdiksi" class="tab-pane hidden">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-2xl font-bold text-slate-900 border-l-4 border-amber-500 pl-4 mb-4">
+                    Kamus Diksi & Kosakata Akuntabilitas Birokrasi Tinggi
+                </h2>
+                <p class="text-slate-600 mb-6">
+                    Gunakan diksi yang bervariasi untuk mendemonstrasikan kedalaman analisis tata kelola kinerja satker. Gantilah kosakata monoton Anda dengan rujukan diksi berikut:
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:border-blue-500 transition-colors">
+                        <span class="text-xs font-black text-amber-600 uppercase tracking-wider block mb-2">Menghasilkan / Mencapai</span>
+                        <ul class="space-y-1.5 text-xs text-slate-700">
+                            <li>• Membukukan capaian masif</li>
+                            <li>• Mencatatkan performa optimal</li>
+                            <li>• Mengeskalasi target antara</li>
+                            <li>• Merealisasikan sasaran strategis</li>
+                            <li>• Memanifestasikan tingkat keluaran</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:border-blue-500 transition-colors">
+                        <span class="text-xs font-black text-amber-600 uppercase tracking-wider block mb-2">Disebabkan Oleh</span>
+                        <ul class="space-y-1.5 text-xs text-slate-700">
+                            <li>• Berkelindan erat dengan</li>
+                            <li>• Dipicu secara linear oleh</li>
+                            <li>• Dipengaruhi secara kuat oleh</li>
+                            <li>• Berakar pada faktor penentu</li>
+                            <li>• Direfleksikan secara utuh dari</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:border-blue-500 transition-colors">
+                        <span class="text-xs font-black text-amber-600 uppercase tracking-wider block mb-2">Program Kegiatan Taktis</span>
+                        <ul class="space-y-1.5 text-xs text-slate-700">
+                            <li>• Diakselerasi melalui instrumen</li>
+                            <li>• Dikonversikan dalam rencana aksi</li>
+                            <li>• Diwujudkan lewat intervensi kegiatan</li>
+                            <li>• Ditopang oleh atensi operasional</li>
+                            <li>• Disokong penyempurnaan taktis</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:border-blue-500 transition-colors">
+                        <span class="text-xs font-black text-amber-600 uppercase tracking-wider block mb-2">Hubungan Kolaborasi</span>
+                        <ul class="space-y-1.5 text-xs text-slate-700">
+                            <li>• Sinergi kolaboratif multipihak</li>
+                            <li>• Kemitraan strategis lintas sektoral</li>
+                            <li>• Harmonisasi regulasi komprehensif</li>
+                            <li>• Konsolidasi horizontal berkelanjutan</li>
+                            <li>• Koordinasi berkala berjenjang</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 7: QUALITY CONTROL -->
+        <section id="content-qualitycontrol" class="tab-pane hidden">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-2xl font-bold text-slate-900 border-l-4 border-amber-500 pl-4 mb-4">
+                    Lembar Kendali Mandiri (Quality Assurance Checklist)
+                </h2>
+                <p class="text-slate-600 mb-6">
+                    Lakukan verifikasi mandiri sebelum menyerahkan draf dokumen LKjIP Bab III Anda ke tim evaluator:
+                </p>
+
+                <div class="overflow-x-auto border border-slate-200 rounded-xl">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-50 text-slate-700 text-xs font-bold uppercase tracking-wider">
+                                <th class="p-4 border-b border-slate-200 w-16 text-center">No</th>
+                                <th class="p-4 border-b border-slate-200">Indikator Kunci Verifikasi Mutu Narasi</th>
+                                <th class="p-4 border-b border-slate-200 w-40 text-center">Status Validasi</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-xs text-slate-700">
+                            <tr>
+                                <td class="p-4 text-center font-bold">1</td>
+                                <td class="p-4 font-semibold text-slate-800">Apakah seluruh draf analisis IKK telah menyajikan perbandingan target dan realisasi kuantitatif secara eksplisit?</td>
+                                <td class="p-4 text-center">
+                                    <input type="checkbox" class="w-5 h-5 rounded border-slate-300 text-blue-900 focus:ring-blue-500 cursor-pointer">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-center font-bold">2</td>
+                                <td class="p-4 font-semibold text-slate-800">Apakah terdapat analisis tren perbandingan data historis Year-on-Year minimal 2 tahun ke belakang?</td>
+                                <td class="p-4 text-center">
+                                    <input type="checkbox" class="w-5 h-5 rounded border-slate-300 text-blue-900 focus:ring-blue-500 cursor-pointer">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-center font-bold">3</td>
+                                <td class="p-4 font-semibold text-slate-800">Apakah terdapat jembatan analisis logis yang mengaitkan realisasi tahun ini dengan target pencapaian jangka panjang Renstra Kantor Wilayah?</td>
+                                <td class="p-4 text-center">
+                                    <input type="checkbox" class="w-5 h-5 rounded border-slate-300 text-blue-900 focus:ring-blue-500 cursor-pointer">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-center font-bold">4</td>
+                                <td class="p-4 font-semibold text-slate-800">Apakah rincian korelasi anggaran (Linkage Finansial) dan perhitungan efisiensi nominal rupiah dimasukkan pada poin 6?</td>
+                                <td class="p-4 text-center">
+                                    <input type="checkbox" class="w-5 h-5 rounded border-slate-300 text-blue-900 focus:ring-blue-500 cursor-pointer">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 text-center font-bold">5</td>
+                                <td class="p-4 font-semibold text-slate-800">Apakah program kerja unggulan, sosialisasi, ataupun forum taktis operasional DIPA yang menyokong keberhasilan telah dipaparkan secara detail?</td>
+                                <td class="p-4 text-center">
+                                    <input type="checkbox" class="w-5 h-5 rounded border-slate-300 text-blue-900 focus:ring-blue-500 cursor-pointer">
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Area -->
+    <footer class="mt-12 py-6 border-t border-slate-200 text-center text-xs text-slate-500">
+        &copy; Kantor Wilayah Kementerian Hukum Jambi
+    </footer>
+</div>
+
+<!-- Custom Toast Notification Box -->
+<div id="toast-notif" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 ease-out bg-slate-900 text-white rounded-xl shadow-lg p-4 max-w-sm flex items-center gap-3 border border-slate-800">
+    <div id="toast-icon" class="text-xl">✨</div>
+    <div>
+        <p id="toast-msg" class="text-xs font-semibold leading-relaxed">Pesan notifikasi...</p>
+    </div>
+</div>
+
+<script>
+    // System Wide Application State & UI Handling
+    let rowCounter = 2; // Default starting rows
+
+    // Custom Toast Notification System (Bypass native alert)
+    function showToast(message, icon = "✅") {
+        const toast = document.getElementById('toast-notif');
+        const msgEl = document.getElementById('toast-msg');
+        const iconEl = document.getElementById('toast-icon');
+
+        msgEl.innerText = message;
+        iconEl.innerText = icon;
+
+        // Reset and animate in
+        toast.classList.remove('translate-y-20', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+
+        // Automitigate out in 3.5 seconds
+        setTimeout(() => {
+            toast.classList.remove('translate-y-0', 'opacity-100');
+            toast.classList.add('translate-y-20', 'opacity-0');
+        }, 3500);
+    }
+
+    // Tab switcher
+    function openTab(tabId) {
+        // Hide all panes
+        document.querySelectorAll('.tab-pane').forEach(el => {
+            el.classList.add('hidden');
+            el.classList.remove('block');
+        });
+
+        // Deactivate all buttons
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.classList.remove('bg-blue-950', 'text-white', 'border-blue-950');
+            btn.classList.add('border-transparent', 'text-slate-600', 'hover:text-blue-900', 'hover:bg-slate-100');
+        });
+
+        // Show targets
+        const activePane = document.getElementById('content-' + tabId);
+        if(activePane) {
+            activePane.classList.remove('hidden');
+            activePane.classList.add('block');
+        }
+
+        // Active tab styling
+        const activeTabBtn = document.getElementById('tab-' + tabId);
+        if(activeTabBtn) {
+            activeTabBtn.classList.remove('border-transparent', 'text-slate-600', 'hover:text-blue-900', 'hover:bg-slate-100');
+            activeTabBtn.classList.add('bg-blue-950', 'text-white', 'border-blue-950');
+        }
+    }
+
+    // Dynamic row appendance
+    function addRow() {
+        rowCounter++;
+        const tbody = document.getElementById('tbody-capaian');
+        const tr = document.createElement('tr');
+        tr.setAttribute('data-row-id', rowCounter);
+        tr.className = "hover:bg-slate-50 transition";
+        tr.innerHTML = `
+            <td class="p-4 text-center font-bold text-slate-500 row-num">${rowCounter}</td>
+            <td class="p-2">
+                <textarea class="w-full p-2 border border-slate-200 rounded-lg text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none" rows="2" placeholder="Tulis sasaran strategis/kegiatan..."></textarea>
+            </td>
+            <td class="p-2">
+                <textarea class="w-full p-2 border border-slate-200 rounded-lg text-xs focus:ring-2 focus:ring-blue-500 focus:outline-none" rows="2" placeholder="Tulis nama indikator kinerja kegiatan..."></textarea>
+            </td>
+            <td class="p-2 text-center">
+                <select class="p-2 border border-slate-200 rounded-lg text-xs bg-white w-full focus:ring-2 focus:ring-blue-500 focus:outline-none select-polarity" onchange="calculateRow(this)">
+                    <option value="positif" selected>Positif (+)</option>
+                    <option value="negatif">Negatif (-)</option>
+                </select>
+            </td>
+            <td class="p-2">
+                <input type="number" class="w-full p-2 border border-slate-200 rounded-lg text-xs text-right focus:ring-2 focus:ring-blue-500 focus:outline-none val-target" value="100" step="any" oninput="calculateRow(this)">
+            </td>
+            <td class="p-2">
+                <input type="number" class="w-full p-2 border border-slate-200 rounded-lg text-xs text-right focus:ring-2 focus:ring-blue-500 focus:outline-none val-realisasi" value="0" step="any" oninput="calculateRow(this)">
+            </td>
+            <td class="p-4 text-right font-bold text-slate-900 cell-capaian">0.00%</td>
+            <td class="p-4 text-center">
+                <span class="badge badge-gagal bg-rose-500 text-white text-[11px] px-2.5 py-1 rounded-full font-bold cell-kategori shadow-sm">Tidak Berhasil</span>
+            </td>
+            <td class="p-2 text-center">
+                <div class="flex flex-col gap-1">
+                    <select class="p-1 border border-slate-200 rounded bg-white text-[11px] select-ikk-map" onchange="mapToIKK(this, ${rowCounter})">
+                        <option value="">-- Hubungkan ke IKK --</option>
+                        <option value="1">IKK 1 (TL BPK)</option>
+                        <option value="2">IKK 2 (Dukman)</option>
+                        <option value="3">IKK 3 (AHU Pemahaman)</option>
+                        <option value="4">IKK 4 (AHU Pengaduan)</option>
+                        <option value="5">IKK 5 (KI Kepatuhan)</option>
+                        <option value="6">IKK 6 (KI Pelanggaran)</option>
+                        <option value="7">IKK 7 (KI Maturitas)</option>
+                        <option value="8">IKK 8 (BPHN Anev Perda)</option>
+                        <option value="9">IKK 9 (BPHN Bankum)</option>
+                        <option value="10">IKK 10 (BPHN JDIH)</option>
+                        <option value="11">IKK 11 (BPHN Posbankum)</option>
+                        <option value="12">IKK 12 (PP Rencana)</option>
+                        <option value="13">IKK 13 (PP Rancang)</option>
+                        <option value="14">IKK 14 (BSK Kebijakan)</option>
+                    </select>
+                    <button class="text-rose-600 hover:text-rose-800 text-xs font-bold py-1 px-2 hover:bg-rose-50 rounded" onclick="deleteRow(this)">Hapus Baris</button>
+                </div>
+            </td>
+        `;
+        tbody.appendChild(tr);
+        updateRowNumbers();
+        calculateAll();
+        showToast("Satu baris indikator baru berhasil ditambahkan.");
+    }
+
+    // Row deletion mechanics
+    function deleteRow(btn) {
+        const tr = btn.closest('tr');
+        tr.remove();
+        updateRowNumbers();
+        calculateAll();
+        showToast("Baris berhasil dihapus.", "🗑️");
+    }
+
+    // Row serial indexing
+    function updateRowNumbers() {
+        const rows = document.querySelectorAll('#tbody-capaian tr');
+        rows.forEach((row, index) => {
+            row.querySelector('.row-num').innerText = index + 1;
+        });
+    }
+
+    // Individual row logic implementation
+    function calculateRow(element) {
+        const tr = element.closest('tr');
+        const polarity = tr.querySelector('.select-polarity').value;
+        const target = parseFloat(tr.querySelector('.val-target').value) || 0;
+        const realisasi = parseFloat(tr.querySelector('.val-realisasi').value) || 0;
+        
+        let capaian = 0;
+
+        if (target > 0) {
+            if (polarity === 'positif') {
+                capaian = (realisasi / target) * 100;
+            } else {
+                // Formula untuk polaritas negatif: (((2 * target) - realisasi) / target) * 100%
+                capaian = (((2 * target) - realisasi) / target) * 100;
+            }
+        } else if (target === 0 && realisasi === 0) {
+            capaian = 100; 
+        } else {
+            capaian = 0;
+        }
+
+        // Output formatting
+        const formattedCapaian = capaian.toFixed(2);
+        tr.querySelector('.cell-capaian').innerText = formattedCapaian + '%';
+
+        // Badge classes adjustments
+        const badge = tr.querySelector('.cell-kategori');
+        badge.className = 'badge text-[11px] px-2.5 py-1 rounded-full font-bold cell-kategori shadow-sm'; 
+        
+        if (capaian > 100) {
+            badge.innerText = 'Sangat Berhasil';
+            badge.classList.add('bg-emerald-500', 'text-white');
+        } else if (capaian >= 90) {
+            badge.innerText = 'Berhasil';
+            badge.classList.add('bg-blue-500', 'text-white');
+        } else if (capaian >= 70) {
+            badge.innerText = 'Cukup Berhasil';
+            badge.classList.add('bg-amber-500', 'text-slate-900');
+        } else if (capaian >= 55) {
+            badge.innerText = 'Kurang Berhasil';
+            badge.classList.add('bg-orange-500', 'text-white');
+        } else {
+            badge.innerText = 'Tidak Berhasil';
+            badge.classList.add('bg-rose-500', 'text-white');
+        }
+
+        updateSummaryStats();
+    }
+
+    // Cumulative calculations
+    function calculateAll() {
+        const rows = document.querySelectorAll('#tbody-capaian tr');
+        rows.forEach(row => {
+            const targetInput = row.querySelector('.val-target');
+            calculateRow(targetInput);
+        });
+    }
+
+    // Calculating cumulative aggregates
+    function updateSummaryStats() {
+        const rows = document.querySelectorAll('#tbody-capaian tr');
+        let totalCapaianCapped = 0;
+        let count = rows.length;
+
+        rows.forEach(row => {
+            const capText = row.querySelector('.cell-capaian').innerText;
+            const capVal = parseFloat(capText) || 0;
+            
+            // Apply 120% cap rule for aggregates
+            totalCapaianCapped += Math.min(capVal, 120);
+        });
+
+        const avgCapped = count > 0 ? (totalCapaianCapped / count) : 0;
+        
+        document.getElementById('stat-total').innerText = count;
+        document.getElementById('stat-avg').innerText = avgCapped.toFixed(2) + '%';
+
+        const predikatBadge = document.getElementById('stat-predikat');
+        predikatBadge.className = 'badge text-xs px-3 py-1 rounded-full font-bold shadow-sm';
+        
+        if (avgCapped > 100) {
+            predikatBadge.innerText = 'Sangat Berhasil';
+            predikatBadge.classList.add('bg-emerald-500', 'text-white');
+        } else if (avgCapped >= 90) {
+            predikatBadge.innerText = 'Berhasil';
+            predikatBadge.classList.add('bg-blue-500', 'text-white');
+        } else if (avgCapped >= 70) {
+            predikatBadge.innerText = 'Cukup Berhasil';
+            predikatBadge.classList.add('bg-amber-500', 'text-slate-900');
+        } else if (avgCapped >= 55) {
+            predikatBadge.innerText = 'Kurang Berhasil';
+            predikatBadge.classList.add('bg-orange-500', 'text-white');
+        } else {
+            predikatBadge.innerText = 'Tidak Berhasil';
+            predikatBadge.classList.add('bg-rose-500', 'text-white');
+        }
+    }
+</script>
+
+<script>
+    // DATA REKAPITULASI ULTIMATE - SEMUA ANALISIS DENGAN PARMETER DINAMIS [ ... ]
+    const ikkData = {
+        "1": {
+            title: "IKK 1: Persentase tindak lanjut rekomendasi hasil pemeriksaan BPK (Sekretariat Jenderal)",
+            p1: "Berdasarkan rujukan formal Perjanjian Kinerja Tahun Anggaran 2026, sasaran strategis 'Terwujudnya tindak lanjut rekomendasi hasil pemeriksaan BPK' menetapkan parameter target akuntabilitas sebesar [Isi Target, contoh: 85%]. Melalui konsistensi pelaksanaan fungsi kepatuhan internal oleh jajaran subbagian terkait, satuan kerja berhasil merealisasikan angka definitif riil sebesar [Isi Realisasi Kuantitatif] dokumen rekomendasi yang tuntas ditindaklanjuti. Formulasi perhitungan rasio kinerja menghasilkan persentase capaian akuntabilitas sebesar [Hitung % Capaian]% yang menurut matriks gradasi evaluasi SAKIP diklasifikasikan ke dalam predikat [Sangat Memuaskan / Memuaskan / Cukup] serta mencerminkan komitmen tinggi terhadap tata kelola kepatuhan hukum.",
+            p2: "Melalui penelaahan data komparatif historis lintas tahun (Year-on-Year) untuk mendeteksi tren perkembangan akuntabilitas keuangan, indikator kepatuhan finansial ini merupakan [Uraikan status riwayat tren historis, contoh: instrumen pengukuran performa yang baru diadakan pada tahun anggaran 2026 / mengalami kenaikan dari tahun lalu]. Ketiadaan atau perubahan parameter pembanding di tahun fiskal sebelumnya disebabkan oleh [Isi Alasan Perubahan Tren Historis, contoh: restrukturisasi matriks penilaian kinerja internal / adanya sisa temuan tahun lalu yang baru terselesaikan]. Kondisi ini dijadikan [Isi Dampak Evaluasi Historis terhadap Satker, contoh: pijakan fundamental baseline baru bagi satker / bahan evaluasi perbaikan SOP verifikasi dokumen].",
+            p3: "Apabila disandingkan dengan parameter arah kebijakan strategis jangka menengah Renstra Kantor Wilayah, realisasi indikator tahun berjalan berada pada posisi [Isi Posisi Capaian Terhadap Keterkaitan Renstra, contoh: akseleratif yang sangat adaptif / memenuhi target tahapan berkala] dalam mendukung kerangka [Isi Tujuan Makro Renstra Satker, contoh: penguatan tata kelola keuangan negara yang akuntabel]. Target jangka menengah yang dibebankan dapat dipenuhi secara bertahap [Isi Dampak Terhadap Target Jangka Panjang, contoh: tanpa menimbulkan penumpukan tunggakan administratif / guna mengamankan target opini WTP akhir periode]. Hal ini memastikan bahwa visi organisasi dalam mewujudkan birokrasi yang bersih dapat berjalan sesuai dengan peta jalan yang telah disepakati bersama.",
+            p4: "Dalam konteks agregat makro eksternal, indikator kinerja kegiatan ini [Isi Status Komparasi Standar Nasional, contoh: tidak memiliki perbandingan standar nasional langsung / berada di atas rata-rata nasional instansi vertikal] mengingat ruang lingkup instrumen pengukuran ini bersifat [Isi Ruang Lingkup Standar, contoh: internal dalam ekosistem reformasi birokrasi Kementerian Hukum / nasional lintas kementerian]. Pengukuran efektivitas penyelesaian temuan berpedoman pada [Isi Rujukan Regulasi Standar Nasional, contoh: standar operasional prosedur penyelesaian kerugian negara yang berlaku secara asimetris]. Kondisi parameter ini menuntut satuan kerja untuk [Isi Tindakan Penyesuaian Standar Satker, contoh: terus meningkatkan kualitas penyusunan jawaban atas rekomendasi].",
+            p5: "Ditinjau dari analisis kausalitas kedalaman (Root Cause Analysis), pemenuhan target kepatuhan tindak lanjut ini dipicu secara linear oleh faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: ketelitian validasi dokumen pendukung dan kecepatan respons tim verifikator]. Di sisi lain, kendala atau hambatan internal yang dihadapi berupa [Isi Hambatan Internal/Eksternal, contoh: keterlambatan koordinasi dengan unit pelaksana teknis]. Faktor eksternal pendukung yang memperlancar pencapaian adalah [Isi Faktor Eksternal Pendukung, contoh: tingginya asistensi proaktif dari jajaran tim auditor BPK], sedangkan hambatan eksternal yang sempat membayangi adalah [Isi Hambatan Eksternal jika ada, contoh: terbatasnya waktu pemenuhan dokumen tindak lanjut].",
+            p6: "Pencapaian performa output indikator tersebut ditopang oleh realisasi penyerapan finansial pada sub-kegiatan terkait sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total alokasi pagu DIPA sebesar Rp [Isi Pagu Anggaran Rupiah]. Efektivitas daya serap finansial yang menyentuh angka [Hitung % Serapan Anggaran]% ini menghasilkan rasio efisiensi sebesar [Hitung: 100% - % Serapan Anggaran]%. Hal ini secara nyata membuktikan [Isi Analisis Efisiensi/Kausalitas Finansial, contoh: implementasi prinsip Value for Money di mana alokasi biaya minimal mampu menggerakkan kepatuhan penyelesaian dokumen secara maksimal / penyerapan anggaran berjalan linear dengan output kinerja].",
+            p7: "Keberhasilan pemenuhan target indikator ini diakselerasi secara konkret melalui pelaksanaan [Nama Kegiatan Utama, contoh: Kegiatan Rekonsiliasi Pemutakhiran Data Tindak Lanjut Temuan Pemeriksaan BPK] dan [Nama Kegiatan Tambahan, contoh: Penyusunan Rencana Aksi Kepatuhan Internal Semesteran]. Program penunjang tersebut melibatkan seluruh pemangku kepentingan guna menyaring seluruh draf rekomendasi menjadi tindakan korektif yang valid. Adanya pendampingan berkala dari [Nama Pihak Eksternal/Internal, contoh: tim inspektorat jenderal selaku pengawas internal] juga menjadi katalisator penting yang memastikan kesesuaian berkas sebelum diajukan ke BPK.",
+            p8: "Guna menjaga kualitas dan sustainabilitas target, satuan kerja memetakan potensi risiko berupa [Identifikasi Potensi Risiko, contoh: adanya keterlambatan penyerahan dokumen tindak lanjut dari unit pelaksana teknis terkait akibat mutasi personel pengelola keuangan]. Langkah pengendalian risiko yang diterapkan secara ketat adalah [Tindakan Mitigasi Utama, contoh: pemberlakuan sistem peringatan dini (early warning system) administratif berbasis aplikasi kalender kerja]. Satker juga mewajibkan adanya [Tindakan Mitigasi Pendukung, contoh: pembuatan dokumen transfer pengetahuan (handover) bagi setiap pengelola keuangan yang berpindah tugas]."
+        },
+        "2": {
+            title: "IKK 2: Indeks kepuasan terhadap layanan dukungan manajemen (Sekretariat Jenderal)",
+            p1: "Merujuk pada dokumen hukum Perjanjian Kinerja Tahun Anggaran 2026, sasaran mutu 'Meningkatnya kepuasan unit eselon II terhadap layanan dukungan manajemen' menetapkan ambang target kualitas sebesar [Isi Target, contoh: 3.9 Indeks]. Berdasarkan hasil agregasi survei kepuasan pelanggan internal yang diselenggarakan secara objektif, satuan kerja membukukan angka realisasi riil lapangan sebesar [Isi Realisasi Kuantitatif]. Perhitungan rasio capaian akuntabilitas instansi menghasilkan nilai matematis sebesar [Hitung % Capaian]%, yang secara tegas menetapkan posisi kinerja pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Melalui pisau analisis historis lintas tahun (Year-on-Year), capaian performa pada tahun berjalan menunjukkan tren yang [Isi Deskripsi Tren Historis, contoh: konsisten dan stabil / mengalami eskalasi peningkatan signifikan]. Jika dibandingkan dengan tahun lalu yang mencatatkan indeks sebesar [Isi Capaian Tahun Lalu], perubahan yang terjadi menunjukkan dinamika pelayanan yang [Isi Arah Dinamika Historis, contoh: bergerak ke arah positif / membutuhkan optimalisasi pada aspek hospitality]. Stabilitas atau fluktuasi angka ini membuktikan bahwa kualitas fasilitasi [Isi Aspek Pelayanan Historis yang Berpengaruh, contoh: administratif, kecepatan respons, dan transparansi pelayanan fasilitasi keuangan] berhasil [Isi Status Capaian Historis, contoh: dipertahankan dengan baik / ditingkatkan melalui evaluasi berkala].",
+            p3: "Jika dikonversikan dengan target jangka menengah dokumen perencanaan strategis (Renstra), realisasi indeks kepuasan internal tahun ini mencerminkan [Isi Makna Capaian Terhadap Target Renstra, contoh: keberhasilan satker dalam menjaga kestabilan kualitas layanan fasilitasi administratif]. Capaian ini memastikan bahwa fondasi dukungan manajemen [Isi Dampak Kinerja Terhadap Ekosistem Renstra, contoh: tidak mengalami penurunan mutu di tengah proses transisi sistem digital birokrasi]. Hal ini mendukung ketercapaian target akhir Renstra yang menghendaki terwujudnya ekosistem kerja internal yang [Isi Harapan Target Jangka Panjang Renstra, contoh: inklusif, responsif, dan profesional].",
+            p4: "Dalam perbandingan eksternal makro, capaian indeks kepuasan operasional ini dinyatakan [Isi Keterkaitan Standar Nasional, contoh: telah memenuhi standar nilai minimal nasional / berada pada klaster atas indeks nasional] yang ditetapkan untuk indeks pelayanan internal birokrasi pemerintahan. Pemenuhan standar ini menempatkan kualitas pelayanan administratif Kantor Wilayah [Isi Penilaian Kedudukan terhadap Instansi Lain, contoh: sejajar dengan instansi vertikal berkinerja tinggi lainnya]. Pengakuan eksternal atau posisi ini menjadi bukti otentik bahwa [Isi Kesimpulan Komparasi Standar, contoh: reformasi birokrasi di bidang pelayanan manajemen internal telah berjalan sesuai koridor kebijakan nasional].",
+            p5: "Faktor determinan yang memicu keberhasilan atau kegagalan capaian indeks kepuasan operasional ini berakar pada faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: optimalisasi sistem digitalisasi layanan kepegawaian internal dan kecepatan pemrosesan hak finansial]. Namun, terdapat hambatan internal berupa [Isi Hambatan Internal jika ada, contoh: keterbatasan bandwidth jaringan local area network]. Faktor eksternal pendukung yang melancarkan pencapaian adalah [Isi Faktor Eksternal Pendukung, contoh: tingginya partisipasi aktif seluruh pegawai dalam mengisi survei secara jujur], sedangkan hambatan eksternal yang dihadapi adalah [Isi Hambatan Eksternal, contoh: adanya pembaruan berkala pada aplikasi kepegawaian terpusat].",
+            p6: "Capaian kualitas pelayanan didukung secara finansial oleh penyerapan anggaran operasional sebesar Rp [Isi Realisasi Anggaran Rupiah] dari alokasi pagu definitif Rp [Isi Pagu Anggaran Rupiah]. Persentase penyerapan sebesar [Hitung % Serapan Anggaran]% mengindikasikan tingkat efisiensi anggaran sebesar [Hitung: 100% - % Serapan Anggaran]%. Pengelolaan anggaran dukungan manajemen ini merefleksikan [Isi Analisis Kehematan Keuangan, contoh: penghematan biaya tanpa mengorbankan fungsionalitas dan kenyamanan unit kerja pengguna layanan / pemanfaatan anggaran yang proporsional dan transparan].",
+            p7: "Sustainabilitas output kinerja ini ditopang secara mutlak melalui pelaksanaan [Nama Kegiatan Utama, contoh: Kegiatan Pembinaan Terpadu Layanan Kepegawaian], [Nama Kegiatan Humas/IT, contoh: Pelaksanaan Penguatan Reformasi Birokrasi Subbagian Humas, RB, dan TI], serta [Nama Kegiatan Rapat, contoh: Rapat Koordinasi Capaian Kinerja Dukungan Manajemen]. Serangkaian program kerja tersebut berfungsi sebagai wadah evaluasi triwulanan untuk membedah setiap keluhan yang masuk. Pendekatan proaktif ini memastikan setiap kendala administratif pelayanan dapat dicarikan solusinya secara seketika.",
+            p8: "Potensi risiko operasional yang diidentifikasi adalah [Identifikasi Potensi Risiko, contoh: terjadinya penurunan stabilitas jaringan sistem informasi kepegawaian pusat yang dapat menghambat proses pelayanan kenaikan pangkat atau pensiun]. Tindakan pengendalian risiko dilakukan melalui [Tindakan Mitigasi Utama, contoh: penyediaan kanal aduan manual cadangan yang terintegrasi]. Selain itu, dibentuk [Tindakan Mitigasi Pendukung, contoh: tim helpdesk internal khusus Teknologi Informasi yang siaga melakukan asistensi teknis darurat] guna menghindari penumpukan berkas pegawai."
+        },
+        "3": {
+            title: "IKK 3: Tingkat Pemahaman Masyarakat terhadap Layanan AHU di Wilayah (Administrasi Hukum Umum)",
+            p1: "Berdasarkan ketetapan formal Perjanjian Kinerja Tahun Anggaran 2026, sasaran operasional 'Meningkatnya Kualitas Pemahaman Masyarakat terhadap Layanan AHU di Wilayah' mematok angka target indeks sebesar [Isi Target, contoh: 3.22 Indeks]. Dari kompilasi instrumen evaluasi kuesioner pemahaman publik yang disebarkan kepada pengguna layanan, realisasi yang berhasil dikumpulkan adalah sebesar [Isi Realisasi Kuantitatif]. Perhitungan persentase capaian target akuntabilitas menghasilkan nilai sebesar [Hitung % Capaian]%, yang menempatkan indeks performa satker pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Ditinjau dari perspektif historis lintas waktu (Year-on-Year) untuk mengukur konsistensi penyebaran informasi hukum komersial, indikator yang mengukur tingkat literasi hukum publik ini merupakan [Isi Status Riwayat Historis Indikator, contoh: indikator baru pada tahun anggaran 2026 / parameter lanjutan dari tahun sebelumnya]. Perubahan atau keberlanjutan instrumen penilaian [Isi Alasan Dampak Historis, contoh: dari yang sebelumnya berorientasi pada jumlah sosialisasi menjadi pengukuran tingkat pemahaman riil pengetahuannya] membuat data pembanding tahun lalu [Isi Status Ketersediaan Data Histori, contoh: tidak tersedia secara linear / mencatatkan peningkatan indeks dari angka 3.10 ke 3.22]. Namun, capaian tahun ini akan dijadikan [Isi Manfaat Evaluasi Historis untuk Satker, contoh: dasar komparasi utama bagi penilaian efektivitas program edukasi AHU pada tahun-tahun mendatang].",
+            p3: "Dalam kaitannya dengan milestone perencanaan jangka menengah dokumen Renstra Kantor Wilayah Periode 2025-2029, capaian tahun berjalan berada pada posisi strategis sebagai [Isi Kontribusi terhadap Target Renstra Jangka Menengah, contoh: baseline awal yang kuat / pemenuhan milestone capaian tahun kedua]. Tingkat pemahaman yang tinggi dari [Isi Segmentasi Publik Penerima Layanan, contoh: pelaku usaha, notaris, dan pengurus yayasan] mengenai legalitas badan hukum menjadi [Isi Dampak Kinerja terhadap Tujuan Renstra, contoh: motor penggerak pencapaian target peningkatan investasi daerah]. Ketercapaian ini menjamin bahwa target Renstra terkait [Isi Target Spesifik Renstra, contoh: peningkatan kuantitas pendaftaran perseroan perorangan di daerah] dapat terpenuhi secara linier.",
+            p4: "Pada ranah perbandingan makro nasional, indikator ini [Isi Status Penilaian terhadap Standar Nasional, contoh: tidak memiliki pembanding standar nasional langsung karena karakteristik instrumennya spesifik / berhasil melampaui ambang batas standar kualitas layanan publik nasional]. Standarisasi nilai kelulusan ditentukan berdasarkan [Isi Acuan Parameter Penilaian Standar Nasional, contoh: indeks rata-rata penilaian nasional yang ditetapkan oleh Direktorat Jenderal Administrasi Hukum Umum]. Keberhasilan raihan nilai satker ini membuktikan bahwa metode penyampaian informasi hukum di wilayah [Isi Kesimpulan Komparasi Standar Nasional, contoh: telah memenuhi ambang batas kualitas ketetapan pusat / membutuhkan inovasi berbasis kearifan lokal].",
+            p5: "Keberhasilan atau hambatan dalam penyerapan pemahaman hukum ini dipicu secara kuat oleh faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: pergeseran strategi penyuluhan dari model konvensional pasif menjadi pemanfaatan media komunikasi digital interaktif]. Di sisi lain, hambatan internal yang dihadapi adalah [Isi Hambatan Internal jika ada, contoh: terbatasnya personel fungsional penyuluh hukum]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: tingginya antusiasme komunitas pelaku UMKM lokal], sedangkan hambatan eksternal yang mengganggu adalah [Isi Hambatan Eksternal, contoh: luasnya jangkauan geografis wilayah yang belum terpapar akses internet].",
+            p6: "Dukungan fiskal untuk mengamankan output kinerja terealisasi melalui penyerapan anggaran sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total pagu DIPA sebesar Rp [Isi Pagu Anggaran Rupiah]. Dengan serapan finansial sebesar [Hitung % Serapan Anggaran]%, maka efisiensi tercatat [Hitung: 100% - % Serapan Anggaran]%. Hal ini menggambarkan [Isi Analisis Linkage Finansial, contoh: akurasi pengalokasian anggaran di mana setiap rupiah yang dikeluarkan berkorelasi langsung dengan perluasan wawasan hukum masyarakat / perlunya optimalisasi efisiensi pada pos perjalanan dinas penyuluhan].",
+            p7: "Realisasi indikator ini diakselerasi secara nyata lewat serangkaian intervensi operasional DIPA, antara lain [Nama Kegiatan Sosialisasi, contoh: Kegiatan Sosialisasi Layanan Administrasi Hukum Umum Terpadu], [Nama Layanan Jemput Bola, contoh: Penyebaran Informasi Publik AHU Keliling (AHU Goes to Mall)], dan [Nama Workshop Teknis, contoh: Workshop Peningkatan Pemahaman Legalitas Badan Hukum]. Penyelenggaraan kegiatan di pusat-pusat keramaian memotong jarak antara birokrasi dengan masyarakat. Langkah ini terbukti efektif menjaring konstituen baru yang selama ini belum terpapar informasi formal layanan AHU.",
+            p8: "Risiko operasional utama yang membayangi indikator ini adalah [Identifikasi Potensi Risiko, contoh: rendahnya atensi publik terhadap materi hukum yang bersifat teknik dan rumitnya istilah-istilah hukum pidana/perdata]. Langkah pengendalian risiko yang ditempuh satker adalah [Tindakan Mitigasi Utama, contoh: mengemas ulang konten sosialisasi ke dalam bentuk infografis populer yang aplikatif]. Satker juga menyediakan [Tindakan Mitigasi Pendukung, contoh: layanan konsultasi gratis pasca-sosialisasi melalui aplikasi WhatsApp korporat] untuk melayani pertanyaan lanjutan dari masyarakat."
+        },
+        "4": {
+            title: "IKK 4: Persentase Penyelesaian Laporan Pengaduan Masyarakat terkait Notaris (Administrasi Hukum Umum)",
+            p1: "Merujuk pada parameter Perjanjian Kinerja Tahun Anggaran 2026, sasaran pengawasan 'Terwujudnya Penyelesaian Pengaduan Masyarakat terkait Dugaan Pelanggaran Jabatan Notaris' menetapkan komitmen target sebesar [Isi Target, contoh: 98.20%]. Melalui optimalisasi sidang pemeriksaan berkala, realisasi yang dibukukan secara konkret adalah sebesar [Isi Realisasi Kuantitatif] laporan yang diselesaikan dari seluruh berkas aduan yang masuk. Hasil ini menghasilkan persentase kalkulasi akuntabilitas sebesar [Hitung % Capaian]%, menempatkan performa satker pada predikat [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Berdasarkan analisis tren komparatif historis (Year-on-Year), indikator ini mencatatkan performa yang [Isi Kualifikasi Tren Historis, contoh: gemilang yang stabil / mengalami fluktuasi akibat volume aduan meningkat] dari tahun ke tahun. Jika disandingkan dengan rekam jejak Tahun 2024 yang mencatatkan realisasi penyelesaian [Isi Capaian 2024]% dan Tahun 2025 yang juga membukukan angka [Isi Capaian 2025]%, tren tahun berjalan menegaskan [Isi Kesimpulan Tren Historis, contoh: konsistensi tanpa penurunan / keberhasilan penuntasan perkara tunggakan tahun lalu]. Keberhasilan mempertahankan penyelesaian laporan [Isi Dampak Kinerja Historis, contoh: menghindarkan adanya penumpukan sisa berkas kasus di akhir tahun anggaran].",
+            p3: "Apabila disandingkan dengan proyeksi jangka menengah target Renstra Kantor Wilayah, capaian mutlak ini menegaskan [Isi Bentuk Kepatuhan Target Renstra, contoh: kepatuhan satker dalam mengeksekusi fungsi pengawasan profesi hukum demi menjamin kepastian investasi]. Penuntasan laporan aduan masyarakat dapat [Isi Kontribusi terhadap Iklim Regulasi Renstra, contoh: menghindarkan daerah dari sengketa hukum pertanahan atau korporasi yang merusak iklim usaha]. Capaian ini mendukung target jangka menengah Renstra dalam memposisikan kementerian sebagai [Isi Goal Renstra Jangka Panjang Satker, contoh: penjaga pilar kepastian hukum dan pelindung hak keperdataan masyarakat di daerah].",
+            p4: "Dalam perbandingan standar eksternal, indikator ini [Isi Status Terhadap Standar Kompetensi Nasional, contoh: tidak memiliki pembanding standar nasional langsung karena kewenangannya bersifat internal eksekutif / berada pada klaster tingkat kepatuhan penegakan etika tertinggi]. Standar kualitas diukur dari [Isi Batas Tolok Ukur Regulasi Standar, contoh: ketepatan waktu penyelesaian berkas berdasarkan tenggat hari kerja yang diatur dalam Peraturan Menteri]. Keberhasilan penyelesaian seluruh aduan ini membuktikan bahwa tata kelola penanganan pengaduan satker [Isi Kesimpulan Akhir Komparasi Standar, contoh: telah berjalan tepat waktu dan taat asas hukum acara].",
+            p5: "Faktor internal utama penentu keberhasilan atau hambatan penuntasan laporan ini berkelindan dengan faktor internal pendorong berupa [Isi Faktor Internal Pendorong, contoh: tingginya frekuensi sidang berkala yang digelar oleh Majelis Pengawas Daerah Notaris (MPDN)]. Di sisi lain, kendala internal yang sempat dihadapi adalah [Isi Hambatan Internal jika ada, contoh: terbatasnya anggaran operasional sidang lapangan]. Faktor pendorong eksternal ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: sikap kooperatif pelapor dan terlapor dalam memenuhi panggilan], sedangkan hambatan eksternal penentu kelambatan kasus adalah [Isi Hambatan Eksternal, contoh: adanya upaya penundaan kehadiran dari penasihat hukum terlapor].",
+            p6: "Penyelesaian laporan aduan publik didukung penggunaan anggaran finansial riil sebesar Rp [Isi Realisasi Anggaran Rupiah] dari alokasi pagu total Rp [Isi Pagu Anggaran Rupiah]. Daya serap finansial mencapai [Hitung % Serapan Anggaran]% dengan sisa efisiensi anggaran [Hitung: 100% - % Serapan Anggaran]%. Hasil ini mencerminkan [Isi Analisis Keterkaitan Anggaran dan Realisasi, contoh: tingginya nilai kehematan operasional sidang di mana penuntasan perkara dapat dicapai tanpa pemborosan / perlunya penyesuaian unit cost anggaran pada komponen rapat koordinasi penindakan].",
+            p7: "Kinerja penuntasan aduan ini ditopang secara penuh oleh anggaran operasional melalui [Nama Kegiatan Rakor, contoh: Kegiatan Rapat Koordinasi Majelis Pengawas Wilayah Notaris (MPWN)], [Nama Kegiatan Audit, contoh: Pelaksanaan Audit Kepatuhan Lapangan bagi Notaris Baru], and [Nama Kegiatan Layanan, contoh: Penguatan Pelayanan Pengaduan Pengawasan Jabatan Notaris secara Terintegrasi]. Program-program tersebut memperkuat kompetensi para anggota majelis pengawas dari unsur akademisi, notaris, dan pemerintah. Peningkatan kapasitas ini berdampak langsung pada ketajaman analisis hukum dalam setiap putusan.",
+            p8: "Potensi risiko operasional yang mungkin timbul adalah [Identifikasi Potensi Risiko, contoh: adanya gugatan Tata Usaha Negara (TUN) balik dari pihak notaris yang dijatuhi sanksi administratif atau rekomendasi pemecatan]. Mitigasi risiko yang dipersiapkan adalah [Tindakan Mitigasi Utama, contoh: penguatan dasar argumentasi hukum Berita Acara Pemeriksaan (BAP) yang wajib disusun secara presisi]. Satker juga melakukan [Tindakan Mitigasi Pendukung, contoh: pengetatan penerapan hukum acara pemeriksaan] guna menjamin keabsahan formil putusan."
+        },
+        "5": {
+            title: "IKK 5: Tingkat kepatuhan layanan pelindungan Kekayaan Intelektual (Kekayaan Intelektual)",
+            p1: "Berdasarkan dokumen Perjanjian Kinerja Tahun Anggaran 2026, sasaran makro 'Meningkatnya Layanan pelindungan dan pemanfaatan Kekayaan Intelektual di wilayah' menetapkan target batas kepatuhan sebesar [Isi Target, contoh: 85%]. Dalam implementasi operasionalnya di lapangan, jajaran fungsional terkait berhasil mencatatkan nilai realisasi riil sebesar [Isi Realisasi Kuantitatif] poin penilaian instrumen. Hasil tersebut menghasilkan persentase capaian akuntabilitas total sebesar [Hitung % Capaian]%, yang secara kualitatif diklasifikasikan ke dalam kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Melalui proses komparasi data performa historis (Year-on-Year) untuk mengevaluasi efektivitas sistem pelindungan hak kekayaan intelektual komersial, indikator tingkat kepatuhan ini merupakan [Isi Kedudukan Riwayat Historis, contoh: parameter pengukuran baru / kelanjutan penyempurnaan dari indikator tahun lalu]. Rekam data kinerja kuantitatif dari tahun fiskal sebelumnya [Isi Kondisi Pembanding Historis, contoh: belum tersedia akibat adanya sinkronisasi standar penilaian baru / mencatatkan peningkatan mutu tata kelola dari level cukup ke level baik]. Kondisi atau perubahan tren historis ini memacu satuan kerja untuk [Isi Rencana Tindak Lanjut Historis Satker, contoh: menjadikan capaian tahun berjalan sebagai fondasi utama analisis performa berkala].",
+            p3: "Jika disandingkan dengan target perencanaan strategis jangka menengah Renstra Kantor Wilayah, capaian kepatuhan yang dibukukan tahun ini membuktikan [Isi Keterkaitan Output dengan Target Renstra, contoh: berjalannya fungsi asistensi pendaftaran merek dan hak cipta lokal secara linear]. Pemenuhan kepatuhan ini memberikan [Isi Manfaat Kinerja bagi Wilayah sesuai Renstra, contoh: jaminan perlindungan bagi produk-produk ekonomi kreatif daerah agar memiliki daya saing tinggi]. Hal ini sejalan dengan arah kebijakan Renstra untuk [Isi Target Utama Jangka Panjang Renstra, contoh: menaikkan kontribusi sektor ekonomi kreatif lokal terhadap perekonomian wilayah].",
+            p4: "Dalam skala nasional, parameter tingkat kepatuhan ini diukur secara mandiri dalam ekosistem internal instansi vertikal melalui [Isi Acuan Evaluasi Standar Eksternal, contoh: penilaian mandiri pelaksanaan reformasi birokrasi bidang kekayaan intelektual]. Posisi capaian satker jika disandingkan dengan standar nasional dinilai [Isi Kualifikasi Komparasi Standar Nasional, contoh: telah memenuhi ambang batas aman indikator indeks kepatuhan reformasi birokrasi pusat]. Hasil angka capaian satker ini membuktikan [Isi Kesimpulan Hasil Uji Standar Eksternal, contoh: kesiapan wilayah dalam menjalankan kebijakan nasional pelindungan kekayaan intelektual].",
+            p5: "Akselerasi peningkatan atau penurunan target ini dipengaruhi secara kuat oleh faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: intensifnya pembukaan gerai layanan konsultasi dan kemudahan pendaftaran melalui aplikasi digital merek]. Di sisi lain, kendala internal yang dihadapi adalah [Isi Hambatan Internal, contoh: minimnya anggaran untuk sosialisasi ke daerah perbatasan]. Faktor eksternal pendukung yang melancarkan kegiatan adalah [Isi Faktor Eksternal Pendukung, contoh: sinergi yang produktif dengan Dinas Koperasi dan UMKM], sedangkan hambatan eksternal yang muncul adalah [Isi Hambatan Eksternal, contoh: masih rendahnya kesadaran hukum sebagian perajin tradisional].",
+            p6: "Capaian target akuntabilitas didukung penyerapan finansial riil DIPA satker sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total pagu operasional sebesar Rp [Isi Pagu Anggaran Rupiah]. Realisasi fiskal ini mencatatkan persentase daya serap sebesar [Hitung % Serapan Anggaran]% dan tingkat efisiensi [Hitung: 100% - % Serapan Anggaran]%. Nilai sisa anggaran ini membuktikan [Isi Kesimpulan Efisiensi Finansial, contoh: penyerapan anggaran berjalan secara produktif dan tepat sasaran / perlunya realokasi sisa anggaran ke komponen pengawasan pasar fisik].",
+            p7: "Tercapainya output indikator ini ditopang secara masif oleh alokasi anggaran [Nama Kegiatan Edukasi, contoh: Kegiatan Edukasi Pencegahan Pelanggaran Kekayaan Intelektual], [Nama Workshop Asistensi, contoh: Workshop Asistensi Pendaftaran KI Komunitas], and [Nama Monitoring, contoh: Monitoring Evaluasi Standar Layanan Publik Terpadu KI]. Melalui program edukasi tatap muka, satker berhasil merangkul kelompok masyarakat sadar kekayaan intelektual. Layanan asistensi langsung di tempat memangkas keraguan masyarakat terhadap rumitnya prosedur pendaftaran.",
+            p8: "Risiko operasional utama yang dihadapi satker adalah [Identifikasi Potensi Risiko, contoh: maraknya pemalsuan produk atau penggunaan merek terkenal tanpa izin pasca pendaftaran akibat lemahnya kontrol pasar fisik]. Langkah pengendalian risiko yang ditempuh adalah [Tindakan Mitigasi Utama, contoh: pembentukan tim pemantau pasar tradisional dan modern serta penyediaan pos pengaduan pelanggaran KI keliling]. Satker juga mengintensifkan [Tindakan Mitigasi Pendukung, contoh: sosialisasi mengenai konsekuensi hukum pidana bagi para pengedar produk bajakan]."
+        },
+        "6": {
+            title: "IKK 6: Persentase Pelanggaran Kekayaan Intelektual yang Selesai Ditangani (Kekayaan Intelektual)",
+            p1: "Merujuk pada ikatan hukum Perjanjian Kinerja Tahun Anggaran 2026, sasaran penegakan hukum 'Optimalnya Penanganan dan Penyelesaian Sengketa Hak Kekayaan Intelektual di kewilayahan' menetapkan target penuntasan perkara sebesar [Isi Target, contoh: 31%]. Melalui tindakan penegakan regulasi yustisial oleh tim penyidik, realisasi penanganan yang berhasil diselesaikan di lapangan adalah sebesar [Isi Realisasi Kuantitatif] perkara. Angka ini menghasilkan persentase capaian akuntabilitas akhir sebesar [Hitung % Capaian]%, memposisikan kinerja satker pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Berdasarkan tinjauan historis riwayat kinerja (Year-on-Year) untuk memetakan tingkat penyelesaian sengketa merek atau hak cipta, indikator ini merupakan [Isi Status Pengukuran Historis, contoh: indikator baru yang pertama kali diterapkan / kelanjutan penanganan dari sisa berkas perkara tahun lalu]. Penilaian performa pada tahun fiskal sebelumnya [Isi Alasan Perbandingan Historis, contoh: menggunakan instrumen yang berbeda sehingga komparasi angka riil belum dapat disajikan secara linear / mencatatkan tren kenaikan penyelesaian dari total 5 kasus menjadi 8 kasus]. Meskipun demikian, capaian penuntasan kasus pada tahun anggaran berjalan ini akan menjadi [Isi Pemanfaatan Riwayat Historis Bagi Satker, contoh: tolok ukur kesuksesan tim PPNS dalam menegakkan hukum kekayaan intelektual di masa depan].",
+            p3: "Dalam kerangka jangka menengah Renstra, realisasi penanganan sengketa tahun berjalan terbukti [Isi Tingkat Kesesuaian Kinerja dengan Renstra, contoh: selaras dengan arah kebijakan nasional untuk memberikan perlindungan hukum konkret bagi para pencipta]. Penyelesaian kasus pemalsuan atau pembajakan dapat [Isi Dampak Kinerja terhadap Target Makro Renstra, contoh: memulihkan kepercayaan publik terhadap sistem pelindungan hukum di daerah]. Keberhasilan ini mendukung target Renstra dalam [Isi Sasaran Utama Jangka Panjang Renstra Satker, contoh: menekan angka sengketa niaga dan memperkuat penegakan hukum bisnis di wilayah].",
+            p4: "Terkait perbandingan eksternal, pengukuran keberhasilan penanganan perkara ini berbasis pada [Isi Acuan Standar Penilaian Eksternal, contoh: klaster penegakan hukum kekayaan intelektual yang disesuaikan dengan karakteristik penyidikan pegawai negeri sipil]. Kinerja satker dalam menyelesaikan berkas perkara dinilai [Isi Evaluasi Kedudukan Terhadap Standar Nasional, contoh: telah memenuhi standar koordinasi penuntutan pidana bersama pihak kejaksaan]. Standar ini memastikan bahwa setiap kasus yang ditangani [Isi Jaminan Kepatuhan terhadap Standar Eksternal, contoh: memiliki kepastian hukum hukum acara yang sah dan berkekuatan hukum tetap].",
+            p5: "Variabel utama yang memengaruhi keberhasilan atau kelambatan penyelesaian sengketa ini berakar pada faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: kuatnya kompetensi teknis tim PPNS Kantor Wilayah serta ketersediaan penyidik fungsional yang siaga]. Kendala internal yang menghambat penegakan hukum adalah [Isi Hambatan Internal jika ada, contoh: keterbatasan alat bukti forensik digital]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: sinergi terintegrasi bersama aparat penegak hukum dari unsur kepolisian daerah], sedangkan hambatan eksternal lapangan berupa [Isi Hambatan Eksternal, contoh: hilangnya jejak pelaku atau penutupan lokasi gudang pemalsuan secara mendadak].",
+            p6: "Raihan kinerja yustisial didukung serapan anggaran operasional penindakan sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total pagu operasional sebesar Rp [Isi Pagu Anggaran Rupiah]. Angka ini mencatatkan persentase daya serap sebesar [Hitung % Serapan Anggaran]% serta nilai efisiensi [Hitung: 100% - % Serapan Anggaran]%. Efisiensi atau ketepatan biaya tercapai melalui [Isi Uraian Analisis Efisiensi Keuangan, contoh: penggabungan beberapa agenda pemeriksaan saksi dalam satu waktu perjalanan dinas / penerapan metode klarifikasi daring sebelum turun ke lapangan].",
+            p7: "Keberhasilan penanganan sengketa tersebut dikonversikan melalui program aksi operasional, yaitu [Nama Kegiatan Operasi, contoh: Kegiatan Operasi Lapangan Pengawasan Kekayaan Intelektual Terpadu], [Nama Kegiatan Rapat PPNS, contoh: Rapat Koordinasi Tim Penyidik Pegawai Negeri Sipil (PPNS) KI], and [Nama Kegiatan Alternatif Sengketa, contoh: Sosialisasi Mediasi Alternatif Penyelesaian Sengketa KI]. Penyelenggaraan operasi pasar terpadu memberikan efek jera bagi para pengedar produk ilegal.",
+            p8: "Potensi risiko operasional yang dihadapi di lapangan adalah [Identifikasi Potensi Risiko, contoh: adanya resistensi fisik atau penolakan dari pelaku pelanggaran saat dilakukan tindakan penyitaan barang bukti di pusat perbelanjaan]. Mitigasi risiko yang disiapkan adalah [Tindakan Mitigasi Utama, contoh: kewajiban melakukan pra-analisis intelijen secara mendalam sebelum menurunkan tim]. Satker juga melakukan [Tindakan Mitigasi Pendukung, contoh: koordinasi pengamanan melekat dengan personel kepolisian setempat] guna menjamin keselamatan tim."
+        },
+        "7": {
+            title: "IKK 7: Tingkat Maturitas Pengelolaan Pemanfaatan Kekayaan Intelektual (Kekayaan Intelektual)",
+            p1: "Berdasarkan draf formal Perjanjian Kinerja Tahun Anggaran 2026, sasaran pengembangan 'Meningkatnya Maturitas Pengelolaan Pemanfaatan Kekayaan Intelektual di Wilayah' menetapkan target kemandirian pada level [Isi Target, contoh: 2.5 Level]. Melalui serangkaian kegiatan pembinaan komersialisasi aset intelektual lokal, realisasi riil yang berhasil dicapai adalah sebesar [Isi Realisasi Kuantitatif] level capaian. Hasil ini membuahkan persentase pencapaian target akuntabilitas sebesar [Hitung % Capaian]%, mendudukkan posisi satker pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Melalui analisis komparasi data performa historis (Year-on-Year) untuk menilai tingkat kemandirian ekosistem ekonomi kreatif, indikator maturitas pengelolaan pemanfaatan ini merupakan [Isi Status Historis Indikator, contoh: instrumen pengukuran baru yang dirancang pusat / kelanjutan pengembangan dari tahun fiskal sebelumnya]. Ketiadaan atau keberadaan data pembanding [Isi Alasan Dampak Historis terhadap Angka Kinerja, contoh: disebabkan oleh perubahan fokus pengukuran dari aspek kuantitas pendaftaran menjadi kualitas hilirisasi komersial produk]. Nilai level yang diraih tahun ini menjadi [Isi Kegunaan Hasil Evaluasi Historis, contoh: titik tolak pengukuran efektivitas program hilirisasi produk berbasis komoditas lokal pada periode mendatang].",
+            p3: "Apabila dikorelasikan dengan arah target jangka menengah dokumen perencanaan strategis (Renstra) Wilayah, capaian level maturitas tahun ini berfungsi sebagai [Isi Kedudukan Capaian Terhadap Milestone Renstra, contoh: baseline fondasi awal yang krusial / pemenuhan target antara tahunan]. Keberhasilan menaikkan kemandirian pengelolaan komoditas ini mampu [Isi Dampak Capaian terhadap Target Kewilayahan Renstra, contoh: memperkuat posisi tawar produk daerah di pasar nasional]. Capaian ini sejalan dengan visi Renstra dalam [Isi Goal Jangka Panjang Renstra Satker, contoh: mewujudkan klaster industri kreatif berbasis kearifan lokal yang tangguh dan mandiri].",
+            p4: "Inovasi formil dalam perbandingan eksternal, indikator ini mengacu pada instrumen khusus [Isi Nama Instrumen Acuan Standar Eksternal, contoh: tata kelola perlindungan KI yang diselenggarakan secara berkala oleh kementerian terkait]. Raihan level maturitas satuan kerja ini menempatkan performa pengelolaan kekayaan intelektual wilayah pada posisi [Isi Kedudukan terhadap Standar Nasional/Regional, contoh: strategis di tingkat regional / sejajar dengan target minimal standardisasi tata kelola]. Hasil ini menunjukkan [Isi Kesimpulan Hasil Komparasi Standar Eksternal, contoh: berjalannya fungsi fasilitasi komersialisasi kekayaan intelektual secara berkelanjutan].",
+            p5: "Akselerasi peningkatan level maturitas ini dipengaruhi secara linear oleh faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: intensifnya pendampingan pendaftaran Kekayaan Intelektual Komunal (KIK) serta pembukaan pusat konsultasi KI]. Di sisi lain, kendala internal yang menghambat akselerasi adalah [Isi Hambatan Internal jika ada, contoh: terbatasnya keahlian fungsional dalam melakukan valuasi ekonomi aset KI]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: tingginya dukungan pemerintah daerah dalam mengusulkan hak paten], sedangkan hambatan eksternal yang dihadapi adalah [Isi Hambatan Eksternal, contoh: kurangnya minat investor lokal untuk mendanai riset hilirisasi komersial].",
+            p6: "Kinerja pencapaian level maturitas ditopang oleh daya serap keuangan riil DIPA sebesar Rp [Isi Realisasi Anggaran Rupiah] dari alokasi total pagu Rp [Isi Pagu Anggaran Rupiah]. Tingkat serapan anggaran tercatat sebesar [Hitung % Serapan Anggaran]% dengan sisa efisiensi anggaran sebesar [Hitung: 100% - % Serapan Anggaran]%. Nilai ini menunjukkan [Isi Kesimpulan Analisis Linkage Finansial, contoh: pengelolaan keuangan yang efisien dalam menggerakkan program komersialisasi aset intelektual / perlunya realokasi pos biaya untuk memaksimalkan publikasi komoditas indikasi geografis].",
+            p7: "Output kinerja ini diwujudkan lewat intervensi kegiatan strategis, meliputi [Nama Program Promosi, contoh: Program Peningkatan Promosi dan Diseminasi Kekayaan Intelektual], [Nama Kegiatan Kampus, contoh: Kegiatan Inisiasi Pembentukan Sentra KI Perguruan Tinggi], and [Nama Forum Diskusi, contoh: Forum Diskusi Hilirisasi Komersialisasi Produk Kekayaan Intelektual Komunal]. Melalui pembentukan sentra KI di universitas, satker berhasil mendekatkan layanan perlindungan paten bagi para peneliti lokal.",
+            p8: "Risiko operasional yang diidentifikasi adalah [Identifikasi Potensi Risiko, contoh: kurangnya pemanfaatan nilai ekonomi atas merek atau paten yang telah terdaftar oleh masyarakat karena keterbatasan modal usaha]. Tindakan pengendalian risiko yang diambil satker adalah [Tindakan Mitigasi Utama, contoh: menyelenggarakan pameran bisnis (business matching) secara berkala]. Forum ini mempertemukan para pemilik hak kekayaan intelektual lokal dengan [Tindakan Mitigasi Pendukung, contoh: kalangan perbankan dan investor nasional] guna mempermudah akses pembiayaan produksi."
+        },
+        "8": {
+            title: "IKK 8: Persentase Hasil Anev Pelaksanaan Perda yang Ditindaklanjuti Pemda (BPHN)",
+            p1: "Merujuk pada klausul hukum Perjanjian Kinerja Tahun Anggaran 2026, sasaran koordinasi 'Terwujudnya Pelaksanaan Rencana Tindak Lanjut Hasil Analisis dan Evaluasi Pelaksanaan Perda' menetapkan target efektivitas sebesar [Isi Target, contoh: 15%]. Melalui kemitraan legislatif yang intensif, realisasi rekomendasi yang resmi ditindaklanjuti oleh pemerintah daerah adalah sebesar [Isi Realisasi Kuantitatif] naskah rekomendasi. Angka ini menghasilkan persentase capaian akuntabilitas sebesar [Hitung % Capaian]%, menempatkan performa pada predikat [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Berdasarkan analisis perkembangan data komparatif historis lintas tahun (Year-on-Year) untuk mengukur tingkat kepatuhan penataan produk hukum daerah, indikator pengawasan perda ini merupakan [Isi Status Pengukuran Historis, contoh: parameter baru dalam matriks pelaporan / kelanjutan evaluasi dari periode produk hukum sebelumnya]. Ketiadaan atau keberadaan data pembanding kuantitatif dari tahun anggaran sebelumnya disebabkan oleh [Isi Alasan Perubahan Tren Historis, contoh: perubahan nomenklatur dan metodologi penilaian dari Badan Pembinaan Hukum Nasional]. Meskipun demikian, capaian tahun ini akan dijadikan [Isi Dampak Historis Bagi Keberlanjutan Satker, contoh: indikator utama penilaian kualitas rekomendasi hukum satker pada tahun-tahun mendatang].",
+            p3: "Dalam kerangka jangka menengah dokumen Renstra, ketercapaian target ini membuktikan [Isi Keterkaitan Capaian Terhadap Target Jangka Menengah Renstra, contoh: keberhasilan Kantor Wilayah dalam memosisikan fungsional perancang peraturan perundang-undangan sebagai mitra strategis daerah]. Rekomendasi yang ditindaklanjuti dapat memastikan bahwa [Isi Manfaat Output Terhadap Target Wilayah Renstra, contoh: regulasi daerah tidak menghambat jalannya pembangunan ekonomi nasional]. Capaian ini mendukung target jangka menengah Renstra dalam [Isi Visi Utama Renstra Satker Jangka Panjang, contoh: mewujudkan harmonisasi hukum yang menyeluruh antara pusat dan daerah].",
+            p4: "Ditinjau dari perbandingan makro eksternal, capaian tahun ini dinilai [Isi Kedudukan Terhadap Standar Kompetensi Nasional, contoh: membukukan performa tinggi di atas rata-rata agregat efektivitas instrumen pengawasan hukum standar nasional]. Responsivitas yang tinggi dari jajaran pemerintah daerah membuktikan bahwa naskah akademis yang dihasilkan satker [Isi Penilaian Mutu Terhadap Standar Nasional, contoh: memiliki nilai aplikatif yang tinggi]. Pengakuan ini menegaskan [Isi Hasil Akhir Komparasi Standar Eksternal, contoh: keandalan kompetensi fungsional analis hukum dalam membedah kelemahan regulasi lokal].",
+            p5: "Akar penyebab atau pendorong utama pemenuhan tindak lanjut ini dipicu secara kuat oleh faktor internal berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: kualitas kajian naskah rekomendasi yang disusun secara tajam, objektif, dan melibatkan public hearing]. Di sisi lain, kendala internal yang dihadapi adalah [Isi Hambatan Internal jika ada, contoh: terbatasnya jumlah anggaran kunjungan koordinasi lapangan]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: tingginya komitmen biro hukum pemerintah provinsi], sedangkan hambatan eksternal yang sempat memperlambat adalah [Isi Hambatan Eksternal, contoh: lamanya proses birokrasi politik di tingkat legislatif daerah].",
+            p6: "Output keberhasilan penyelesaian rekomendasi didukung realisasi finansial sub-kegiatan terkait sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total pagu alokasi Rp [Isi Pagu Anggaran Rupiah]. Nilai serapan fiskal sebesar [Hitung % Serapan Anggaran]% menghasilkan tingkat efisiensi anggaran [Hitung: 100% - % Serapan Anggaran]%. Hal ini membuktikan [Isi Analisis Keterkaitan Anggaran dengan Hasil, contoh: optimalnya efisiensi pembiayaan rapat kajian tanpa mengurangi mutu naskah rekomendasi / perlunya rasionalisasi anggaran pos konsumsi guna dialihkan ke penambahan volume naskah kajian].",
+            p7: "Keberhasilan penyerapan rekomendasi hukum ini ditopang secara nyata oleh program kerja berupa [Nama Kegiatan Anev, contoh: Kegiatan Analisis dan Evaluasi Produk Hukum Daerah], [Nama Pertemuan Ilmiah, contoh: Pertemuan Ilmiah Naskah Akademik Bersama DPRD/Pemda], and [Nama Monitoring Berkelanjutan, contoh: Monitoring Implementasi Tindak Lanjut Rekomendasi Hasil Anev Perda]. Melalui monitoring berkala ke kabupaten/kota, satker dapat mengawal proses revisi perda secara langsung.",
+            p8: "Potensi risiko operasional utama adalah [Identifikasi Potensi Risiko, contoh: adanya pergantian kepemimpinan di daerah hasil pilkada yang dapat mengubah arah kebijakan politik hukum daerah secara mendadak]. Mitigasi risiko dilakukan melalui [Tindakan Mitigasi Utama, contoh: pelembagaan kerja sama format MoU formal yang mengikat institusi secara berkelanjutan]. Satker juga melakukan [Tindakan Mitigasi Pendukung, contoh: sosialisasi intensif kepada jajaran sekretariat dewan] agar proses pembahasan anev perda tetap masuk dalam prioritas legislasi daerah."
+        },
+        "9": {
+            title: "IKK 9: Persentase Pemberian Bantuan Hukum secara Litigasi dan Non Litigasi (BPHN)",
+            p1: "Berdasarkan mandat Perjanjian Kinerja Tahun Anggaran 2026, sasaran keadilan publik 'Terwujudnya Akses Keadilan Melalui Pemberian Bantuan Hukum yang Merata' menetapkan komitmen target penyerapan kasus sebesar [Isi Target, contoh: 89%]. Melalui pengawasan ketat terhadap Organisasi Bantuan Hukum (OBH), realisasi pendampingan perkara masyarakat miskin yang tercapai sebesar [Isi Realisasi Kuantitatif] kasus. Hasil ini menghasilkan capaian akuntabilitas [Hitung % Capaian]%, menempatkan predikat kinerja pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Melalui penelaahan data komparatif historis lintas tahun (Year-on-Year), aspek perkembangan indikator jaminan keadilan ini mengalami tren [Isi Deskripsi Tren Historis Kuantitatif, contoh: stabilisasi mutu pendampingan perkara / peningkatan kuantitas penyerapan perkara litigasi]. Jika dibandingkan dengan data Tahun 2024 (Target [Isi Target 2024]%, Realisasi [Isi Realisasi 2024]%) dan Tahun 2025 (Target [Isi Target 2025]%, Realisasi [Isi Realisasi 2025]%), capaian tahun berjalan membuktikan [Isi Kesimpulan Kemajuan Lintas Tahun, contoh: konsistensi perluasan akses hukum tanpa adanya kelompok yang terabaikan]. Kestabilan atau kenaikan tren ini mengonfirmasi bahwa [Isi Faktor Evaluasi Historis Satker, contoh: jejaring organisasi bantuan hukum terakreditasi di wilayah bekerja secara konsisten sesuai aturan].",
+            p3: "Apabila disandingkan dengan parameter arah kebijakan strategis yang tertuang di dalam dokumen Rencana Strategis (Renstra) jangka menengah, realisasi capaian indikator pada tahun berjalan menunjukkan posisi yang [Isi Posisi Terhadap Target Milestone Renstra, contoh: telah memenuhi standar target berkala / melompat melampaui proyeksi tahunan]. Penyerapan anggaran bantuan hukum litigasi maupun non-litigasi yang merata dapat memastikan [Isi Dampak Output terhadap Tujuan Renstra, contoh: tidak adanya kelompok masyarakat rentan yang terabaikan hak hukumnya]. Hal ini mengakselerasi ketercapaian target Renstra terkait [Isi Target Utama Jangka Panjang Renstra Satker, contoh: indeks kepuasan pelayanan hukum dan pemerataan keadilan di wilayah].",
+            p4: "Dalam konteks agregat makro eksternal, realisasi pemberian bantuan hukum di wilayah ini dinyatakan [Isi Keterkaitan Posisi dengan Standar Nasional, contoh: telah memenuhi ambang batas standardisasi pemenuhan akses keadilan bagi masyarakat miskin (access to justice) di tingkat nasional]. Rasio penyelesaian perkara perkapita menempatkan Kantor Wilayah pada [Isi Predikat Kedudukan terhadap Klaster Nasional, contoh: klaster instansi vertikal yang responsif hukum dan ramah kelompok rentan]. Pengakuan nasional atau kesesuaian standar eksternal ini menjadi tolak ukur [Isi Kesimpulan Hasil Evaluasi Standar Nasional, contoh: keberhasilan implementasi undang-undang bantuan hukum di daerah].",
+            p5: "Dilihat dari analisis kausalitas (Root Cause Analysis), faktor utama yang memicu keberhasilan atau kendala target ini dipengaruhi secara linear oleh faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: ketepatan proses verifikasi berkas perkara pada aplikasi Sidbankum dan kecepatan tim pengawas]. Di sisi lain, hambatan internal yang muncul adalah [Isi Hambatan Internal, contoh: minimnya anggaran untuk melakukan monitoring ke pulau terluar]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: aktifnya jajaran rutan dan lapas dalam memberikan ruang sosialisasi], sedangkan hambatan eksternal lapangan berupa [Isi Hambatan Extrenal, contoh: kelangkaan OBH terakreditasi di beberapa kabupaten terpencil].",
+            p6: "Pencapaian performa output indikator tersebut didukung penuh oleh realisasi penyerapan anggaran finansial pada sub-kegiatan terkait sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total pagu alokasi anggaran Rp [Isi Pagu Anggaran Rupiah]. Dengan serapan [Hitung % Serapan Anggaran]% dan tingkat efisiensi [Hitung: 100% - % Serapan Anggaran]%, pengeluaran biaya per perkara dinilai [Isi Analisis Keterkaitan Anggaran dengan Hasil, contoh: sangat akuntabel, bersih dari penyimpangan, serta memenuhi asas efisiensi anggaran / memerlukan pengawasan tambahan pada komponen biaya non-litigasi].",
+            p7: "Keberhasilan pemenuhan target indikator ini diakselerasi secara masif dan konkret melalui DIPA satuan kerja, meliputi [Nama Kegiatan Verifikasi, contoh: Kegiatan Verifikasi dan Akreditasi Organisasi Bantuan Hukum (OBH) Baru], [Nama Kegiatan Evaluasi, contoh: Pengawasan dan Evaluasi Lapangan Kinerja OBH Eksisting], serta [Nama Workshop Paralegal, contoh: Workshop Peningkatan Kapasitas Paralegal Wilayah]. Proses akreditasi OBH baru memperluas sebaran layanan ke kabupaten terpencil.",
+            p8: "Guna menjaga kualitas, satker memetakan potensi risiko berupa [Identifikasi Potensi Risiko, contoh: adanya oknum OBH yang melakukan pungutan liar kepada klien miskin dengan dalih biaya operasional tambahan]. Pengendalian risiko secara ketat diterapkan melalui [Tindakan Mitigasi Utama, contoh: penyebaran kuesioner konfirmasi acak langsung kepada warga binaan penerima layanan]. Satker juga melakukan [Tindakan Mitigasi Pendukung, contoh: penatuhan sanksi pengurangan kuota anggaran penanganan kasus] bagi OBH yang terbukti melanggar pakta integritas."
+        },
+        "10": {
+            title: "IKK 10: Tingkat Penyelesaian Layanan Pengelolaan Dokumen dan Information Hukum Nasional di Wilayah (BPHN)",
+            p1: "Berdasarkan rujukan formal Perjanjian Kinerja Tahun Anggaran 2026, sasaran layanan keterbukaan informasi 'Meningkatnya Kualitas Layanan Jaringan Dokumentasi dan Informasi Hukum (JDIH)' menetapkan target pemenuhan sebesar [Isi Target, contoh: 70%]. Melalui digitalisasi dokumen regulasi daerah, realisasi integrasi berkas yang dicapai di lapangan adalah sebesar [Isi Realisasi Kuantitatif] dokumen. Hasil ini membuahkan persentase capaian target akuntabilitas sebesar [Hitung % Capaian]%, menempatkan kinerja satker pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Melalui penelaahan data komparatif historis lintas tahun (Year-on-Year), aspek perkembangan indikator perpustakaan hukum digital ini merupakan [Isi Status Kedudukan Historis, contoh: indikator baru yang diintegrasikan pada tahun anggaran berjalan / kelanjutan penyempurnaan basis data elektronik tahun lalu]. Perubahan instrumen atau kelanjutan pengelolaan [Isi Alasan Perubahan Tren Historis, contoh: dari aspek kuantitas buku fisik menjadi persentase integrasi sistem digital terpusat] menyebabkan ketiadaan atau perubahan data pembanding berupa [Isi Kondisi Data Pembanding Historis, contoh: tidak tersedia data linear lintas tahun / peningkatan jumlah anggota JDIH dari 5 kabupaten menjadi 12 kabupaten]. Namun, lompatan integrasi pangkalan data regulasi tahun ini mencatatkan [Isi Kesimpulan Evaluasi Historis Satker, contoh: kemajuan teknologi informasi hukum yang masif].",
+            p3: "Apabila disandingkan dengan parameter arah kebijakan strategis Renstra jangka menengah, realisasi capaian indikator pada tahun berjalan menunjukkan posisi yang [Isi Posisi Terhadap Kerangka Kerja Renstra, contoh: sangat akseleratif dan adaptif terhadap era keterbukaan informasi / memenuhi proyeksi target capaian jangka menengah]. Pengelolaan JDIH yang terintegrasi mempermudah akses masyarakat dalam [Isi Manfaat Output Kinerja Terhadap Tujuan Renstra, contoh: mengunduh produk hukum daerah secara gratis dan valid]. Ketercapaian target ini menjamin pemenuhan target Renstra dalam [Isi Goal Jangka Panjang Renstra Satker, contoh: mewujudkan transparansi produk hukum publik guna mendukung program reformasi birokrasi daerah].",
+            p4: "Dalam konteks agregat makro eksternal, indikator kinerja kegiatan pengelolaan dokumen hukum di wilayah ini [Isi Status Kesesuaian Standar Nasional, contoh: telah disesuaikan secara fungsional dengan standar parameter pengisian portal JDIHN nasional yang dikelola oleh BPHN pusat]. Keberhasilan satker dalam mengintegrasikan seluruh produk hukum tingkat kabupaten membuktikan [Isi Bentuk Pengakuan Standar Eksternal Nasioal, contoh: kepatuhan wilayah terhadap standar keterbukaan informasi nasional]. Penilaian sistem komparatif eksternal ini menempatkan portal JDIH satker pada [Isi Kategori Penilaian Standar Nasional, contoh: klaster kategori badan publik yang informatif].",
+            p5: "Analisis kausalitas menunjukkan pendorong atau hambatan capaian ini bersumber dari faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: penyediaan infrastruktur pemindai berkecepatan tinggi serta pemberian pelatihan teknis e-reporting kepada operator]. Di sisi lain, kendala internal yang menghambat adalah [Isi Hambatan Internal jika ada, contoh: terbatasnya kapasitas ruang penyimpanan database lokal]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: tingginya kerja sama dari jajaran sekretariat daerah kabupaten], sedangkan hambatan eksternal yang dihadapi berupa [Isi Hambatan Eksternal, contoh: seringnya terjadi pergantian (mutasi) pengelola operator JDIH di tingkat daerah].",
+            p6: "Raihan target kinerja pengelolaan dokumen didukung penuh oleh penyerapan finansial riil anggaran DIPA sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total pagu anggaran definitif Rp [Isi Pagu Anggaran Rupiah]. Nilai penyerapan mencatatkan persentase serapan [Hitung % Serapan Anggaran]% dan efisiensi fiskal [Hitung: 100% - % Serapan Anggaran]%, membuktikan [Isi Analisis Efisiensi Keuangan, contoh: keandalan sistem penganggaran operasional TI tanpa pemborosan / perlunya penyesuaian alokasi anggaran pos pemeliharaan perangkat lunak pada tahun depan].",
+            p7: "Keberhasilan pemenuhan target indikator ini ditopang secara konseptual oleh pemanfaatan anggaran [Nama Kegiatan Integrasi, contoh: Kegiatan Integrasi Sistem Basis Data Anggota JDIH Daerah], [Nama Bimbingan Teknis, contoh: Bimbingan Teknis Pengelolaan Dokumentasi Hukum Berbasis Digital], and [Nama Penatausahaan Arsip, contoh: Penatausahaan Arsip Produk Hukum Lokal]. Pelaksanaan bimbingan teknis secara berkala meningkatkan kompetensi para operator daerah.",
+            p8: "Potensi risiko operasional yang diidentifikasi adalah [Identifikasi Potensi Risiko, contoh: terjadinya serangan siber malware atau kebocoran data peladen yang dapat merusak pangkalan data regulasi daerah]. Langkah pengendalian risiko dilakukan melalui [Tindakan Mitigasi Utama, contoh: penerapan pencadangan data otomatis (auto-backup) pada peladen awan terenkripsi secara harian]. Satker juga melakukan [Tindakan Mitigasi Pendukung, contoh: pembatasan hak akses (user-privilege) login operator] guna mengidentifikasi rekam jejak pengubahan dokumen secara transparan."
+        },
+        "11": {
+            title: "IKK 11: Persentase Pos Bantuan Hukum di Wilayah yang Terbentuk Terhadap Total Desa/Kelurahan (BPHN)",
+            p1: "Merujuk pada target kinerja dokumen Perjanjian Kinerja Tahun Anggaran 2026, sasaran pemerataan keadilan 'Terwujudnya Pemerataan Pos Bantuan Hukum di Tingkat Desa dan Kelurahan' mematok angka target minimal sebesar [Isi Target, contoh: 11%]. Atas tingginya partisipasi perangkat desa, realisasi pembentukan pos fisik yang tercapai adalah sebesar [Isi Realisasi Kuantitatif] pos desa. Hasil ini membuahkan persentase capaian kinerja sebesar [Hitung % Capaian]%, menempatkan performa satker pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Ditinjau dari aspek historis lintas tahun (Year-on-Year), indikator perluasan jangkauan hukum ini merupakan [Isi Status Kedudukan Historis, contoh: instrumen pengukuran baru pada tahun anggaran 2026 / program replikasi berkelanjutan dari tahun lalu]. Latar belakang pembentukan atau perubahan tren indikator ini dipicu oleh [Isi Alasan Latar Belakang Perubahan Historis, contoh: tingginya disparitas geografis yang menyulitkan masyarakat pedalaman dalam mengakses konsultasi hukum di ibukota provinsi]. Keberhasilan pembentukan jejaring pos pada tahun [Isi Status Hasil Capaian Historis, contoh: pertama ini menjadi tonggak sejarah baru bagi perluasan keadilan / berjalan sukses menaikkan jumlah pos dari 3 unit menjadi 7 unit].",
+            p3: "Jika disandingkan dengan rencana strategis jangka menengah Renstra Kantor Wilayah, realisasi pembentukan pos bantuan hukum pedesaan pada tahun berjalan menunjukkan [Isi Kualifikasi Keterkaitan Renstra, contoh: akselerasi pencapaian yang sangat baik dalam memenuhi milestone jangka menengah]. Keberadaan pos hukum di tingkat desa mampu [Isi Dampak Kinerja Terhadap Target Wilayah Renstra, contoh: memotong jarak birokrasi pelayanan dan mempermudah penanganan kasus non-litigasi sejak dini]. Capaian ini sejalan dengan target jangka menengah Renstra untuk [Isi Goal Utama Jangka Panjang Renstra Satker, contoh: menaikkan rasio jumlah desa sadar hukum secara signifikan di seluruh kabupaten].",
+            p4: "Dalam perbandingan makro nasional, keberhasilan perluasan jaringan pos bantuan hukum desa ini berhasil menghasilkan parameter pemerataan akses keadilan yang [Isi Kualifikasi Posisi Terhadap Standar Nasional, contoh: tinggi dan memenuhi standar sebaran keadilan bagi wilayah kepulauan]. Satker dinilai sukses mengimplementasikan program [Isi Nama Program Standar Nasional/Regional Satker, contoh: keadilan menyapa desa yang sejajar dengan program prioritas nasional pengentasan kemiskinan struktural]. Keberadaan pos fisik ini diakui secara eksternal mampu [Isi Kesimpulan Dampak Standar Eksternal, contoh: menurunkan potensi sengketa tanah adat di tingkat pedesaan].",
+            p5: "Variabel pendorong atau penghambat keunggulan capaian ini berakar pada faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: kolaborasi terpadu antara penyuluh hukum ahli dengan para kepala desa yang menyediakan ruang fisik]. Di sisi lain, hambatan internal yang muncul adalah [Isi Hambatan Internal, contoh: keterbatasan jumlah fungsional penyuluh hukum untuk piket berkala]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: tingginya kesadaran tokoh adat setempat], sedangkan hambatan eksternal yang mengganggu jalannya pos desa berupa [Isi Hambatan Eksternal, contoh: buruknya infrastruktur jalan akses menuju balai desa binaan].",
+            p6: "Pencapaian volume output pos desa didukung penuh by realisasi penyerapan anggaran DIPA bidang hukum sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total pagu alokasi Rp [Isi Pagu Anggaran Rupiah]. Nilai serapan [Hitung % Serapan Anggaran]% melahirkan efisiensi anggaran [Hitung: 100% - % Serapan Anggaran]%, mencerminkan [Isi Analisis Efisiensi Fiskal, contoh: tingginya nilai Value for Money program non-fisik / perlunya penyesuaian biaya operasional akomodasi penyuluh lapangan].",
+            p7: "Kenaikan drastis output penilai ini ditopang secara linier oleh implementasi program aksi, yaitu [Nama Program Desa, contoh: Program Desa Sadar Hukum Terpadu], [Nama Kegiatan Inisiasi Pos, contoh: Kegiatan Inisiasi Pembentukan Posbankum Desa Bersama Aparatur Pemerintahan Desa], and [Nama Kegiatan Penyuluhan, contoh: Penyuluhan Hukum Serentak di Sektor Kelurahan Binaan]. Sosialisasi serentak mengedukasi pamong desa.",
+            p8: "Risiko operasional utama yang diantisipasi adalah [Identifikasi Potensi Risiko, contoh: ketidakaktifan petugas pos pasca peresmian akibat kendala transportasi menuju lokasi desa yang terpencil]. Langkah pengendalian risiko yang diwajibkan satker adalah [Tindakan Mitigasi Utama, contoh: penerapan presensi digital berbasis lokasi (geo-tagging) bagi petugas]. Satker juga menyediakan [Tindakan Mitigasi Pendukung, contoh: fasilitas piket konsultasi daring (virtual-consultation) melalui konferensi video] sebagai solusi alternatif saat cuaca buruk."
+        },
+        "12": {
+            title: "IKK 12: Persentase Perencanaan Peraturan Perundang-Undangan di Daerah yang Difasilitasi (Ditjen PP)",
+            p1: "Berdasarkan komitmen Perjanjian Kinerja Tahun Anggaran 2026, sasaran tertib regulasi 'Substantif Fasilitasi Perencanaan Regulasi Hukum di Tingkat Daerah' menetapkan target mutlak sebesar [Isi Target, contoh: 100%]. Melalui ketepatan penjadwalan analisis regulasi, realisasi draf perencanaan prolegda yang berhasil difasilitasi adalah sebesar [Isi Realisasi Kuantitatif] naskah program legislasi. Hasil ini menghasilkan persentase capaian akuntabilitas sempurna sebesar [Hitung % Capaian]%, menempatkan kinerja satker pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Melalui penelaahan data komparatif historis lintas tahun (Year-on-Year) untuk mendeteksi konsistensi pelayanan perencanaan hukum, indikator ini memperlihatkan keberhasilan yang [Isi Deskripsi Tren Historis, contoh: stabil secara berkelanjutan / mengalami peningkatan responsivitas daerah]. Jika dibandingkan dengan tahun 2024 dan 2025 yang juga mencatatkan capaian fasilitasi sebesar [Isi Histori Tahun Lalu]%, performa tahun berjalan membuktikan [Isi Kesimpulan Tren Historis Satker, contoh: komitmen tanpa celah jajaran fungsional perancang dalam mengawal regulasi]. Keberhasilan mempertahankan nilai sempurna ini mengonfirmasi [Isi Dampak Evaluasi Historis, contoh: keandalan kemitraan dan koordinasi administratif yang kuat dengan sekretariat DPRD kabupaten/kota].",
+            p3: "Apabila disandingkan dengan target jangka menengah dokumen perencanaan strategis (Renstra), realisasi perencanaan tahun berjalan berhasil [Isi Posisi Terhadap Target Renstra, contoh: memenuhi kenaikan target berkala Renstra secara presisi / mengamankan pencapaian target antara]. Penuntasan fasilitasi perencanaan di awal tahun sidang dapat [Isi Kontribusi Kinerja terhadap Target Makro Renstra, contoh: memberikan waktu yang cukup bagi pemda untuk melakukan kajian naskah akademik secara mendalam]. Hal ini memastikan bahwa target akhir Renstra dalam [Isi Goal Utama Jangka Panjang Renstra Satker, contoh: mewujudkan tertib tahapan legislasi daerah berjalan sesuai jadwal perencanaan nasional].",
+            p4: "Inovasi formil dalam perbandingan standar nasional eksternal, indikator ini dinyatakan [Isi Keterkaitan Posisi dengan Standar Penilaian Nasional, contoh: telah memenuhi seluruh kewajiban formal keterlibatan perancang regulasi sesuai amanat undang-undang nasional]. Tidak ada satu pun rancangan peraturan daerah yang lolos dari tahapan fasilitasi perencanaan Kantor Wilayah. Keabsahan proses legislasi lokal ini diakui secara nasional sebagai [Isi Kesimpulan Hasil Pengujian Standar Eksternal, contoh: pemenuhan asas formal pembentukan undang-undang yang bersih dari cacat prosedur].",
+            p5: "Keberhasilan pencapaian target mutlak atau kendala yang dihadapi dipicu secara internal oleh faktor pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: pemberlakuan mekanisme kerja paralel (parallel drafting) serta pembukaan loket konsultasi perencanaan daring]. Di sisi lain, hambatan internal yang ada berupa [Isi Hambatan Internal jika ada, contoh: terbatasnya jumlah fungsional perancang madya]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: kedisiplinan jajaran DPRD dalam mengirimkan draf usulan inisiatif dewan tepat waktu], sedangkan hambatan eksternal yang menghambat adalah [Isi Hambatan Eksternal, contoh: adanya perubahan mendadak prolegda akibat regulasi baru dari pusat].",
+            p6: "Capaian target perencanaan regulasi didukung realisasi anggaran fasilitasi DIPA secara riil sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total pagu alokasi sebesar Rp [Isi Pagu Anggaran Rupiah]. Serapan anggaran [Hitung % Serapan Anggaran]% menghasilkan sisa efisiensi [Hitung: 100% - % Serapan Anggaran]%, membuktikan [Isi Analisis Keuangan Linkage Finansial, contoh: ketepatan kalkulasi biaya akomodasi rapat pleno pembulatan target / perlunya optimalisasi alokasi pada komponen biaya konsumsi rapat daring].",
+            p7: "Output kinerja ini direalisasikan secara konkret melalui [Nama Kegiatan Fasilitasi Prolegda, contoh: Kegiatan Fasilitasi Penyusunan Prolegda / Propemperda Kabupaten dan Kota], [Nama Rakor Terbuka, contoh: Rapat Koordinasi Penyusunan Ranperda Kumulatif Terbuka], and [Nama Pendampingan Teknis, contoh: Pendampingan Teknis Analisis Perencanaan Regulasi Luar Prolegda]. Penyelenggaraan rapat koordinasi lintas sektoral menyamakan persepsi hukum sejak tahap awal.",
+            p8: "Potensi risiko operasional yang diidentifikasi adalah [Identifikasi Potensi Risiko, contoh: adanya keterlambatan penyerahan draf usulan dari pihak eksekutif daerah akibat perubahan konseptual materi mualan lokal]. Langkah mitigasi risiko dilakukan melalui [Tindakan Mitigasi Utama, contoh: penyusunan kalender kerja bersama (joint-calendar) pengawasan prolegda]. Satker juga melakukan [Tindakan Mitigasi Pendukung, contoh: jemput bola dengan mengirimkan tim asistensi langsung ke kantor bupati/walikota] guna mempercepat usulan."
+        },
+        "13": {
+            title: "IKK 13: Persentase Perancangan Peraturan Perundang-Undangan di Daerah yang Difasilitasi (Ditjen PP)",
+            p1: "Merujuk pada dokumen Perjanjian Kinerja Tahun Anggaran 2026, sasaran penataaan hukum 'Terwujudnya Standardisasi Harmonisasi Perancangan Peraturan Perundang-Undangan Daerah' mematok target keberhasilan penuntasan draf sebesar [Isi Target, contoh: 100%]. Berdasarkan hasil rapat pleno harmonisasi, realisasi berkas ranperda yang sukses difasilitasi adalah [Isi Realisasi Kuantitatif] rancangan peraturan. Hasil ini menghasilkan persentase capaian akuntabilitas sebesar [Hitung % Capaian]%, menetapkan posisi satker pada predikat [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Berdasarkan analisis tren data historis (Year-on-Year) untuk memantau performa fungsional perancang peraturan, indikator harmonisasi produk hukum ini menunjukkan tingkat keberhasilan yang [Isi Deskripsi Tren Historis, contoh: tinggi dan stabil secara konsisten lintas periode / mengalami lonjakan volume berkas sengketa]. Penyandingan data dengan capaian tahun lalu membuktikan satker [Isi Kesimpulan Perbandingan Historis, contoh: konsisten menjaga angka penyelesaian fasilitasi secara paripurna tanpa tunggakan sengketa]. Kestabilan atau peningkatan tren ini merefleksikan [Isi Dampak Historis Bagi Kepercayaan Eksternal, contoh: tingginya kepercayaan pemerintah daerah terhadap kualitas telaah hukum yang dikeluarkan oleh Kantor Wilayah].",
+            p3: "Jika dikonversikan dengan proyeksi target jangka menengah Renstra Kantor Wilayah, pemenuhan fasilitasi perancangan ini telah [Isi Posisi Terhadap Target Jangka Menengah Renstra, contoh: memenuhi target capaian guna memitigasi tumpang tindih aturan hukum / berjalan linear sesuai target tahun kedua Renstra]. Harmonisasi yang tuntas dapat [Isi Kontribusi Capaian Terhadap Ekosistem Hukum Daerah Renstra, contoh: menghindarkan daerah dari pembatalan perda oleh pemerintah pusat akibat pertentangan aturan]. Capaian ini berkontribusi langsung pada [Isi Target Jangka Panjang Renstra Satker, contoh: perbaikan indeks kepastian regulasi daerah jangka menengah].",
+            p4: "Dalam ranah perbandingan eksternal makro nasional, capaian fasilitasi perancangan ini membukukan [Isi Status Kepatuhan Terhadap Standar Nasional, contoh: pemenuhan baku atas syarat formal harmonisasi regulasi lokal sebelum diundangkan secara sah]. Seluruh draf ranperda yang diundangkan telah melalui proses penyelarasan asas hukum oleh perancang berlisensi. Kepatuhan formal eksternal ini menempatkan daerah mitra satker pada posisi [Isi Dampak Posisi Hukum terhadap Standar Nasional, contoh: aman dari risiko pembatalan regulasi yudisial oleh Kementerian Dalam Negeri].",
+            p5: "Faktor utama pendorong atau penghambat penuntasan draf regulasi ini dipicu secara internal oleh faktor pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: kompetensi fungsional perancang peraturan perundang-undangan yang menguasai teknik simplifikasi serta penguatan peran zonasi perancang]. Di sisi lain, kendala internal yang dihadapi adalah [Isi Hambatan Internal jika ada, contoh: sempitnya waktu harmonisasi yang diatur undang-undang]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: sikap kooperatif tim hukum daerah], sedangkan hambatan eksternal yang menyulitkan adalah [Isi Hambatan Eksternal, contoh: adanya muatan politis lokal yang bertentangan dengan draf regulasi pusat].",
+            p6: "Penyelesaian harmonisasi draf didukung penuh penyerapan anggaran finansial sebesar Rp [Isi Realisasi Anggaran Rupiah] dari total alokasi pagu Rp [Isi Pagu Anggaran Rupiah]. Efektivitas serapan [Hitung % Serapan Anggaran]% mencatatkan angka efisiensi anggaran [Hitung: 100% - % Serapan Anggaran]%, menggambarkan [Isi Analisis Efisiensi Fiskal Finansial, contoh: pengelolaan biaya rapat koordinasi yang hemat dan tepat sasaran / perlunya peningkatan anggaran sub-kegiatan pada triwulan akhir untuk mengantisipasi lonjakan berkas].",
+            p7: "Keberhasilan penuntasan perancangan ini ditopang secara operasional oleh pemanfaatan DIPA pada [Nama Kegiatan Pleno, contoh: Kegiatan Rapat Pleno Pengharmonisasian, Pembulatan, dan Pemantapan Konsepsi Rancangan Peraturan Daerah], serta [Nama Kegiatan Pembinaan Kompetensi, contoh: Pembinaan Kompetensi Khusus Perancang Peraturan Perundang-undangan Wilayah]. Forum pleno menjadi wadah krusial untuk menguliti setiap draf pasal.",
+            p8: "Risiko operasional utama yang membayangi indikator ini adalah [Identifikasi Potensi Risiko, contoh: penumpukan (bottle-neck) usulan draf ranperda menjelang akhir tahun sidang DPRD yang berpotensi menurunkan ketelitian analisis perancang]. Pengendalian risiko dilakukan melalui [Tindakan Mitigasi Utama, contoh: pembagian klaster tim perancang lintas zonasi cadangan] and [Tindakan Mitigasi Pendukung, contoh: pemberlakuan batas waktu maksimal (cut-off date) penerimaan berkas usulan harmonisasi]."
+        },
+        "14": {
+            title: "IKK 14: Persentase Tindak Lanjut Rekomendasi Strategi Kebijakan Hukum di Wilayah (BSK Hukum)",
+            p1: "Berdasarkan ketetapan formal dokumen Perjanjian Kinerja Tahun Anggaran 2026, sasaran kemanfaatan riset 'Optimalnya Implementasi Naskah Rekomendasi Strategi Kebijakan Hukum' menetapkan target sebesar [Isi Target, contoh: 95.50%]. Melalui diseminasi naskah kebijakan kepada instansi pengguna, realisasi rekomendasi yang diimplementasikan di lapangan adalah sebesar [Isi Realisasi Kuantitatif] rekomendasi. Hasil ini membuahkan nilai capaian akuntabilitas total [Hitung % Capaian]%, mengelompokkan kinerja satker pada kategori [Sangat Memuaskan / Memuaskan / Cukup].",
+            p2: "Ditinjau dari perspektif historis lintas waktu (Year-on-Year) untuk mengukur tingkat pemanfaatan riset ilmiah, indikator strategi kebijakan hukum di wilayah ini merupakan [Isi Status Kedudukan Historis Indikator, contoh: instrumen pengukuran baru pada tahun anggaran berjalan / kelanjutan pemantauan dampak kebijakan tahun lalu]. Ketiadaan atau perubahan data historis disebabkan oleh [Isi Alasan Perubahan Tren Historis, contoh: restrukturisasi kelembagaan riset pusat yang kini menuntut wilayah melacak pemanfaatan hilir naskah]. Data perdana atau lanjutan tahun ini akan dijadikan [Isi Manfaat Evaluasi Historis Satker, contoh: tolok ukur utama peningkatan kualitas analisis riset hukum dan efektivitas adopsi kebijakan di masa depan].",
+            p3: "Inovasi formil dalam kaitannya dengan roadmap jangka menengah perencanaan strategis Renstra, pencapaian target pemanfaatan naskah ilmiah tahun berjalan berfungsi sebagai [Isi Kontribusi Capaian terhadap Target Renstra, contoh: fondasi instrumen riset yang kuat dalam mendukung pembuatan kebijakan daerah]. Pemenuhan indikator ini membuktikan bahwa rekomendasi riset yang disusun satker [Isi Dampak Kinerja terhadap Sasaran Renstra Jangka Jauh, contoh: berhasil diadopsi dalam pembuatan kebijakan daerah berbasis bukti (evidence-based policy)]. Hal ini mengamankan arah Renstra dalam [Isi Sasaran Utama Jangka Panjang Renstra Satker, contoh: memperkuat kontribusi kajian hukum ilmiah terhadap perbaikan kualitas regulasi daerah].",
+            p4: "Pada ranah komparatif eksternal nasional, realisasi indikator ini [Isi Status Kesesuaian Terhadap Standar Nasional, contoh: telah memenuhi klaster ketetapan kualitas pemanfaatan rekomendasi ilmiah berdasarkan standar mutu Badan Strategi Kebijakan Hukum]. Tingkat penyerapan rekomendasi oleh instansi eksternal membuktikan [Isi Penilaian Mutu terhadap Standar Nasional, contoh: kegunaan praktis dan validitas akademis dari riset yang dilakukan oleh analis kebijakan wilayah]. Hasil komparasi eksternal ini menempatkan kualitas riset Kantor Wilayah pada [Isi Posisi Klaster Standar Nasional Satker, contoh: jajaran atas instansi vertikal penghasil dokumen rekomendasi kebijakan yang aplikatif].",
+            p5: "Analisis kausalitas keberhasilan atau kegagalan penyerapan rekomendasi ini dipengaruhi secara linear oleh faktor internal pendorong berupa [Isi Faktor Internal Pendorong Keberhasilan, contoh: ketepatam pemilihan topik riset yang kontekstual dengan permasalahan hukum aktual dan penguasaan metodologi]. Di sisi lain, kendala internal yang dihadapi adalah [Isi Hambatan Internal jika ada, contoh: terbatasnya jumlah analis kebijakan ahli]. Faktor eksternal pendukung ditunjukkan dengan [Isi Faktor Eksternal Pendukung, contoh: terbukanya dinas-dinas di daerah untuk menerapkan rekomendasi perbaikan], sedangkan hambatan eksternal yang mengganggu adalah [Isi Hambatan Eksternal, contoh: keterbatasan anggaran daerah mitra untuk mengeksekusi rekomendasi fisik riset].",
+            p6: "Ketercapaian output naskah kebijakan didukung secara finansial oleh realisasi penyerapan anggaran operasional riset sebesar Rp [Isi Realisasi Anggaran Rupiah] dari alokasi pagu total Rp [Isi Pagu Anggaran Rupiah]. Rasio serapan anggaran [Hitung % Serapan Anggaran]% menghasilkan sisa efisiensi [Hitung: 100% - % Serapan Anggaran]%, menegaskan [Isi Analisis Keuangan Linkage Finansial, contoh: penghematan alokasi biaya survei lapangan tanpa menurunkan derajat keabsahan sampel riset / perlunya realokasi sisa biaya untuk penambahan volume publikasi jurnal ilmiah].",
+            p7: "Realisasi indikator ini diakselerasi secara substantif melalui anggaran DIPA, yaitu [Nama Kegiatan Diseminasi, contoh: Kegiatan Diseminasi Hasil Analisis Evaluasi Kebijakan Hukum di Wilayah], [Nama Kegiatan Monitoring Pemanfaatan, contoh: Monitoring Pemanfaatan Naskah Rekomendasi Strategis], and [Nama Forum Diskusi, contoh: Forum Diskusi Ilmiah Opini Kebijakan Publik (Opini Kebijakan)]. Penyelenggaraan forum diskusi opini publik secara daring berhasil menarik antusiasme publik.",
+            p8: "Potensi risiko operasional yang diantisipasi adalah [Identifikasi Potensi Risiko, contoh: dokumen rekomendasi hanya berakhir sebagai arsip dokumen ilmiah tanpa dieksekusi oleh instansi teknis karena keterbatasan anggaran daerah]. Tindakan pengendalian risiko dilakukan melalui [Tindakan Mitigasi Utama, contoh: kewajiban penyusunan lembar komitmen umpan balik tertulis]. Satker juga melakukan [Tindakan Mitigasi Pendukung, contoh: audiensi tatap muka berkala dengan kepala dinas terkait] guna mengawal transformasi naskah."
+        }
+    };
+
+    // State mapping for integration
+    let mappedIKKValues = {};
+
+    // Map rows calculator value directly to IKK templates!
+    function mapToIKK(selectEl, rowId) {
+        const ikkId = selectEl.value;
+        if (!ikkId) return;
+
+        // Find the tr row in Tab I (Kalkulator)
+        const tr = document.querySelector(`tr[data-row-id="${rowId}"]`);
+        if (!tr) return;
+
+        const target = tr.querySelector('.val-target').value || "0";
+        const realisasi = tr.querySelector('.val-realisasi').value || "0";
+        const capaian = tr.querySelector('.cell-capaian').innerText || "0%";
+        const kategori = tr.querySelector('.cell-kategori').innerText || "N/A";
+
+        // Store calculations in global object
+        mappedIKKValues[ikkId] = {
+            target: target,
+            realisasi: realisasi,
+            capaian: capaian,
+            kategori: kategori
+        };
+
+        // UI Feedback via Toast
+        showToast(`Data Baris ${rowId} berhasil dipetakan ke IKK ${ikkId}! Buka Tab IV untuk melihat draf.`, "🔗");
+        
+        // Auto update current view if they select the mapped IKK
+        const currentSelectedIKK = document.getElementById("ikkSelector").value;
+        if (currentSelectedIKK === ikkId) {
+            generateTemplate();
+        }
+    }
+
+    // Master Generator Template with live variables
+    function generateTemplate() {
+        const selectedId = document.getElementById("ikkSelector").value;
+        const item = ikkData[selectedId];
+        const container = document.getElementById("dynamicTemplateBox");
+
+        // Determine if there is mapped data from Tab III (Kalkulator)
+        const mapping = mappedIKKValues[selectedId];
+        
+        let customP1 = item.p1;
+        
+        if (mapping) {
+            // Live Replace parameter variables for p1!
+            customP1 = item.p1
+                .replace("[Isi Target, contoh: 85%]", `<strong>${mapping.target}</strong>`)
+                .replace("[Isi Realisasi Kuantitatif]", `<strong>${mapping.realisasi}</strong>`)
+                .replace("[Hitung % Capaian]%", `<strong>${mapping.capaian}</strong>`)
+                .replace("[Sangat Memuaskan / Memuaskan / Cukup]", `<strong>${mapping.kategori}</strong>`);
+        }
+
+        let contentHtml = `
+            <div class="border-2 border-blue-900/40 p-6 rounded-2xl bg-slate-50 shadow-sm relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-3 bg-blue-900 text-white text-[10px] font-bold uppercase rounded-bl-xl tracking-widest">
+                    Live Generator
+                </div>
+                
+                <h3 class="text-blue-950 font-black text-lg mb-1">
+                    Draf Narasi Akuntabilitas Kinerja 8 Sub-Bab Komprehensif
+                </h3>
+                <h4 class="text-xs text-blue-600 font-bold mb-4 uppercase tracking-wide">
+                    ${item.title}
+                </h4>
+
+                <!-- Integration Notice Banner -->
+                ${mapping ? `
+                    <div class="bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-xl p-3 mb-4 text-xs flex items-center justify-between">
+                        <span><strong>🔗 Data Kalkulator Sinkron!</strong> Perbandingan Target & Realisasi sub-bab 1 telah diperbarui otomatis dari hitungan di Tab III.</span>
+                        <button onclick="clearMapping(${selectedId})" class="text-rose-600 hover:text-rose-800 font-bold hover:underline">Hapus Sinkronisasi</button>
+                    </div>
+                ` : `
+                    <div class="bg-amber-50 border border-amber-200 text-amber-900 rounded-xl p-3 mb-4 text-xs">
+                        ⚠️ <strong>Data Belum Sinkron:</strong> Template masih menggunakan variabel braket asli <strong>[ ... ]</strong>. Hubungkan baris indikator Anda di Tab III ke IKK ini untuk sinkronisasi otomatis!
+                    </div>
+                `}
+                
+                <div class="interactive-box bg-white border border-slate-200 rounded-xl p-4 md:p-6 mb-4">
+                    <div id="textTemplateArea" class="text-xs md:text-sm text-slate-800 space-y-4 text-justify leading-relaxed custom-scrollbar max-h-96 overflow-y-auto pr-2">
+                        
+                        <div>
+                            <strong class="text-slate-950 block border-b border-slate-100 pb-1 mb-2">1. Perbandingan Target dan Realisasi Kinerja Tahun 2026</strong>
+                            <p>${customP1}</p>
+                        </div>
+                        
+                        <div>
+                            <strong class="text-slate-950 block border-b border-slate-100 pb-1 mb-2">2. Perbandingan Realisasi dan Capaian Kinerja dengan Tahun Sebelumnya</strong>
+                            <p>${item.p2}</p>
+                        </div>
+                        
+                        <div>
+                            <strong class="text-slate-950 block border-b border-slate-100 pb-1 mb-2">3. Perbandingan Realisasi Kinerja dengan Target Jangka Menengah dalam Renstra</strong>
+                            <p>${item.p3}</p>
+                        </div>
+                        
+                        <div>
+                            <strong class="text-slate-950 block border-b border-slate-100 pb-1 mb-2">4. Perbandingan Realisasi Kinerja Tahun Ini dengan Standar Nasional</strong>
+                            <p>${item.p4}</p>
+                        </div>
+                        
+                        <div>
+                            <strong class="text-slate-950 block border-b border-slate-100 pb-1 mb-2">5. Penyebab Keberhasilan/Kegagalan atau Peningkatan/Penurunan Kinerja</strong>
+                            <p>${item.p5}</p>
+                        </div>
+                        
+                        <div>
+                            <strong class="text-slate-950 block border-b border-slate-100 pb-1 mb-2">6. Analisis atas Efisiensi Penggunaan Sumber Daya (Linkage Finansial)</strong>
+                            <p>${item.p6}</p>
+                        </div>
+                        
+                        <div>
+                            <strong class="text-slate-950 block border-b border-slate-100 pb-1 mb-2">7. Analisis Program/Kegiatan yang Menunjang Keberhasilan (Pemberdayaan DIPA Satker)</strong>
+                            <p>${item.p7}</p>
+                        </div>
+                        
+                        <div>
+                            <strong class="text-slate-950 block border-b border-slate-100 pb-1 mb-2">8. Manajemen Risiko (Potensi Risiko dan Tindak Pengendalian Risiko)</strong>
+                            <p>${item.p8}</p>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-3">
+                    <button class="bg-blue-950 hover:bg-blue-900 text-white text-xs font-bold px-4 py-2.5 rounded-lg transition shadow-sm" onclick="copyTemplateText()">
+                        📋 Salin Seluruh Template
+                    </button>
+                    <button class="bg-slate-200 hover:bg-slate-300 text-slate-700 text-xs font-bold px-4 py-2.5 rounded-lg transition border border-slate-300" onclick="downloadAsDoc()">
+                        📥 Unduh Berkas (.txt)
+                    </button>
+                </div>
+            </div>
+        `;
+        container.innerHTML = contentHtml;
+    }
+
+    // Clear mapping helper
+    function clearMapping(ikkId) {
+        delete mappedIKKValues[ikkId];
+        showToast(`Sinkronisasi IKK ${ikkId} dihapus.`, "🔄");
+        generateTemplate();
+    }
+</script>
+
+<script>
+    // Copy function using robust document selection
+    function copyTemplateText() {
+        const textRange = document.createRange();
+        textRange.selectNode(document.getElementById("textTemplateArea"));
+        window.getSelection().removeAllRanges();
+        window.getSelection().addRange(textRange);
+        try {
+            document.execCommand("copy");
+            showToast("Template draf berhasil disalin ke clipboard! Silakan tempel (paste) ke berkas Word Anda.", "📋");
+        } catch (err) {
+            showToast("Gagal menyalin otomatis. Harap sorot teks secara manual.", "❌");
+        }
+        window.getSelection().removeAllRanges();
+    }
+
+    // Download file generator helper
+    function downloadAsDoc() {
+        const selectedId = document.getElementById("ikkSelector").value;
+        const text = document.getElementById("textTemplateArea").innerText;
+        const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = `Draf_Narasi_Evaluasi_IKK_${selectedId}_LKjIP_2026.txt`;
+        link.click();
+        showToast("Berkas berhasil diunduh.", "📥");
+    }
+
+    // Trigger Initial Calculations & Render default template on body load
+    window.onload = function() {
+        calculateAll();
+        generateTemplate();
+    };
+</script>
+
+</body>
+</html>
